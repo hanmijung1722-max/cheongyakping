@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:02+09:00",
+ "updated": "2026-12-01T19:18+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -1504,98 +1504,6 @@
      "parents": 0,
      "institution": 0,
      "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    }
-   ]
-  },
-  {
-   "id": "2026000525-2026000525",
-   "manage_no": "2026000525",
-   "pblanc_no": "2026000525",
-   "name": "엘리프 시흥 더프라임",
-   "region": "경기",
-   "address": "경기도 시흥시 거모동 시흥거모지구 B-5블록",
-   "units": 304,
-   "builder": "계룡건설산업(주)",
-   "developer": "시흥거모피에프브이(주)",
-   "move_in": "202908",
-   "phone": "16441966",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000525&pblancNo=2026000525",
-   "kind": "민영",
-   "reg": {
-    "spec": false,
-    "adj": false
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-10-29",
-     "end": "2026-10-29"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    {
-     "kind": "first",
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    {
-     "kind": "second",
-     "start": "2026-11-11",
-     "end": "2026-11-11"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-11-17",
-     "end": "2026-11-17"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-11-28",
-     "end": "2026-11-30"
-    }
-   ],
-   "supply": {
-    "general": 114,
-    "newlywed": 44,
-    "first_home": 51,
-    "multi_child": 29,
-    "parents": 8,
-    "institution": 29,
-    "newborn": 29,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "084.9607A",
-     "area": 84.96,
-     "general": 95,
-     "price": 59930,
-     "newlywed": 38,
-     "first_home": 44,
-     "multi_child": 25,
-     "parents": 7,
-     "institution": 25,
-     "newborn": 25,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9236B",
-     "area": 84.92,
-     "general": 19,
-     "price": 59910,
-     "newlywed": 6,
-     "first_home": 7,
-     "multi_child": 4,
-     "parents": 1,
-     "institution": 4,
-     "newborn": 4,
      "youth": 0,
      "etc": 0
     }
