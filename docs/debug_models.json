@@ -1,5 +1,48 @@
 [
  {
+  "name": "서초 롯데캐슬 아트팰리스",
+  "rows": [
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000547",
+    "HOUSE_TY": "035.3230 ",
+    "INSTT_RECOMEND_HSHLDCO": 2,
+    "LFE_FRST_HSHLDCO": 1,
+    "LTTOT_TOP_AMOUNT": "88350",
+    "MNYCH_HSHLDCO": 0,
+    "MODEL_NO": "01",
+    "NWBB_HSHLDCO": 2,
+    "NWWDS_HSHLDCO": 3,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+    "PBLANC_NO": "2026000547",
+    "SPSPLY_HSHLDCO": 8,
+    "SUPLY_AR": "61.1484",
+    "SUPLY_HSHLDCO": 16,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   },
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000547",
+    "HOUSE_TY": "037.9190A",
+    "INSTT_RECOMEND_HSHLDCO": 2,
+    "LFE_FRST_HSHLDCO": 1,
+    "LTTOT_TOP_AMOUNT": "101820",
+    "MNYCH_HSHLDCO": 0,
+    "MODEL_NO": "02",
+    "NWBB_HSHLDCO": 2,
+    "NWWDS_HSHLDCO": 3,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+    "PBLANC_NO": "2026000547",
+    "SPSPLY_HSHLDCO": 8,
+    "SUPLY_AR": "66.2614",
+    "SUPLY_HSHLDCO": 16,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   }
+  ]
+ },
+ {
   "name": "해링턴 플레이스 문래",
   "rows": [
    {
@@ -80,49 +123,6 @@
     "SPSPLY_HSHLDCO": 18,
     "SUPLY_AR": "78.3717",
     "SUPLY_HSHLDCO": 13,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   }
-  ]
- },
- {
-  "name": "중화역 라온프라이빗 센트로",
-  "rows": [
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000497",
-    "HOUSE_TY": "045.0210 ",
-    "INSTT_RECOMEND_HSHLDCO": 0,
-    "LFE_FRST_HSHLDCO": 1,
-    "LTTOT_TOP_AMOUNT": "65800",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "01",
-    "NWBB_HSHLDCO": 0,
-    "NWWDS_HSHLDCO": 2,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000497",
-    "SPSPLY_HSHLDCO": 3,
-    "SUPLY_AR": "60.8010",
-    "SUPLY_HSHLDCO": 4,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   },
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000497",
-    "HOUSE_TY": "058.3650 ",
-    "INSTT_RECOMEND_HSHLDCO": 2,
-    "LFE_FRST_HSHLDCO": 1,
-    "LTTOT_TOP_AMOUNT": "86200",
-    "MNYCH_HSHLDCO": 2,
-    "MODEL_NO": "02",
-    "NWBB_HSHLDCO": 2,
-    "NWWDS_HSHLDCO": 3,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000497",
-    "SPSPLY_HSHLDCO": 10,
-    "SUPLY_AR": "78.0460",
-    "SUPLY_HSHLDCO": 7,
     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
     "YGMN_HSHLDCO": 0
    }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:08+09:00",
+ "updated": "2026-12-04T06:16+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -2952,6 +2952,269 @@
      "parents": 2,
      "institution": 7,
      "newborn": 9,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000547-2026000547",
+   "manage_no": "2026000547",
+   "pblanc_no": "2026000547",
+   "name": "서초 롯데캐슬 아트팰리스",
+   "region": "서울",
+   "address": "서울특별시 서초구 서초동 1448번지",
+   "units": 146,
+   "builder": "롯데건설(주)",
+   "developer": "주식회사 하나자산신탁",
+   "move_in": "202702",
+   "phone": "15518567",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-03",
+     "end": "2026-12-03"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-14",
+     "end": "2026-12-14"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-15",
+     "end": "2026-12-16"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    {
+     "kind": "winner",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-04",
+     "end": "2027-01-06"
+    }
+   ],
+   "supply": {
+    "general": 92,
+    "newlywed": 19,
+    "first_home": 7,
+    "multi_child": 1,
+    "parents": 1,
+    "institution": 13,
+    "newborn": 13,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "035.3230",
+     "area": 35.32,
+     "general": 16,
+     "price": 88350,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 2,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "037.9190A",
+     "area": 37.92,
+     "general": 16,
+     "price": 101820,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 2,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "037.8344B",
+     "area": 37.83,
+     "general": 19,
+     "price": 101970,
+     "newlywed": 4,
+     "first_home": 2,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 3,
+     "newborn": 3,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "037.6645C",
+     "area": 37.66,
+     "general": 14,
+     "price": 100480,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 2,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "039.9628B",
+     "area": 39.96,
+     "general": 18,
+     "price": 109260,
+     "newlywed": 4,
+     "first_home": 2,
+     "multi_child": 0,
+     "parents": 1,
+     "institution": 3,
+     "newborn": 3,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "046.7159",
+     "area": 46.72,
+     "general": 9,
+     "price": 117340,
+     "newlywed": 2,
+     "first_home": 0,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000619-2026000619",
+   "manage_no": "2026000619",
+   "pblanc_no": "2026000619",
+   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+   "region": "경기",
+   "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+   "units": 5,
+   "builder": "(주)서희건설",
+   "developer": "양지지구 2블럭 지역주택조합",
+   "move_in": "203009",
+   "phone": "15447885",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+   "kind": "민영",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-03",
+     "end": "2026-12-03"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-14",
+     "end": "2026-12-14"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-15",
+     "end": "2026-12-15"
+    },
+    {
+     "kind": "winner",
+     "start": "2026-12-21",
+     "end": "2026-12-21"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-04",
+     "end": "2027-01-06"
+    }
+   ],
+   "supply": {
+    "general": 5,
+    "newlywed": 0,
+    "first_home": 0,
+    "multi_child": 0,
+    "parents": 0,
+    "institution": 0,
+    "newborn": 0,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.9671A",
+     "area": 59.97,
+     "general": 2,
+     "price": 43100,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9960B",
+     "area": 60.0,
+     "general": 1,
+     "price": 41900,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "069.9865A",
+     "area": 69.99,
+     "general": 1,
+     "price": 47000,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9999A",
+     "area": 85.0,
+     "general": 1,
+     "price": 56200,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
      "youth": 0,
      "etc": 0
     }
