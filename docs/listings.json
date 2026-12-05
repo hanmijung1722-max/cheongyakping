@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:52+09:00",
+ "updated": "2026-12-05T12:13+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -3106,6 +3106,112 @@
    ]
   },
   {
+   "id": "2026000595-2026000595",
+   "manage_no": "2026000595",
+   "pblanc_no": "2026000595",
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "region": "경기",
+   "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+   "units": 564,
+   "builder": "라온건설(주)",
+   "developer": "코리아신탁(주)",
+   "move_in": "202908",
+   "phone": "15333262",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+   "kind": "민영",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-04",
+     "end": "2026-12-04"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-14",
+     "end": "2026-12-15"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-16",
+     "end": "2026-12-16"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    {
+     "kind": "winner",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-04",
+     "end": "2027-01-06"
+    }
+   ],
+   "supply": {
+    "general": 20,
+    "newlywed": 86,
+    "first_home": 98,
+    "multi_child": 57,
+    "parents": 19,
+    "institution": 57,
+    "newborn": 57,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.9800A",
+     "area": 59.98,
+     "general": 9,
+     "price": 43950,
+     "newlywed": 32,
+     "first_home": 36,
+     "multi_child": 21,
+     "parents": 7,
+     "institution": 21,
+     "newborn": 21,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9800B",
+     "area": 59.98,
+     "general": 3,
+     "price": 43000,
+     "newlywed": 21,
+     "first_home": 24,
+     "multi_child": 14,
+     "parents": 5,
+     "institution": 14,
+     "newborn": 14,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9800",
+     "area": 84.98,
+     "general": 8,
+     "price": 56130,
+     "newlywed": 33,
+     "first_home": 38,
+     "multi_child": 22,
+     "parents": 7,
+     "institution": 22,
+     "newborn": 22,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
    "id": "2026000619-2026000619",
    "manage_no": "2026000619",
    "pblanc_no": "2026000619",
@@ -3337,6 +3443,236 @@
      "newborn": 0,
      "youth": 0,
      "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000621-2026000621",
+   "manage_no": "2026000621",
+   "pblanc_no": "2026000621",
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "region": "경기",
+   "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+   "units": 354,
+   "builder": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
+   "developer": "한국토지주택공사 경기북부지역본부",
+   "move_in": "203008",
+   "phone": "0315282224",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-04",
+     "end": "2026-12-04"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-15",
+     "end": "2026-12-16"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-17",
+     "end": "2026-12-18"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-03-25",
+     "end": "2027-03-31"
+    }
+   ],
+   "supply": {
+    "general": 88,
+    "newlywed": 35,
+    "first_home": 54,
+    "multi_child": 35,
+    "parents": 11,
+    "institution": 54,
+    "newborn": 70,
+    "youth": 0,
+    "etc": 7
+   },
+   "types": [
+    {
+     "ty": "059.0000A",
+     "area": 59.0,
+     "general": 49,
+     "price": 44807,
+     "newlywed": 19,
+     "first_home": 29,
+     "multi_child": 19,
+     "parents": 6,
+     "institution": 29,
+     "newborn": 38,
+     "youth": 0,
+     "etc": 4
+    },
+    {
+     "ty": "059.0000B",
+     "area": 59.0,
+     "general": 20,
+     "price": 44770,
+     "newlywed": 7,
+     "first_home": 11,
+     "multi_child": 7,
+     "parents": 2,
+     "institution": 11,
+     "newborn": 14,
+     "youth": 0,
+     "etc": 1
+    },
+    {
+     "ty": "074.0000A",
+     "area": 74.0,
+     "general": 8,
+     "price": 54283,
+     "newlywed": 4,
+     "first_home": 6,
+     "multi_child": 4,
+     "parents": 1,
+     "institution": 6,
+     "newborn": 8,
+     "youth": 0,
+     "etc": 1
+    },
+    {
+     "ty": "084.0000A",
+     "area": 84.0,
+     "general": 11,
+     "price": 61581,
+     "newlywed": 5,
+     "first_home": 8,
+     "multi_child": 5,
+     "parents": 2,
+     "institution": 8,
+     "newborn": 10,
+     "youth": 0,
+     "etc": 1
+    }
+   ]
+  },
+  {
+   "id": "2026000617-2026000617",
+   "manage_no": "2026000617",
+   "pblanc_no": "2026000617",
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "region": "경기",
+   "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+   "units": 544,
+   "builder": "디엘건설 주식회사, (주) 대림",
+   "developer": "한국토지주택공사 경기북부지역본부",
+   "move_in": "203001",
+   "phone": "0315282224",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-04",
+     "end": "2026-12-04"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-15",
+     "end": "2026-12-16"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-17",
+     "end": "2026-12-18"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-05",
+     "end": "2027-01-05"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-03-25",
+     "end": "2027-03-31"
+    }
+   ],
+   "supply": {
+    "general": 139,
+    "newlywed": 54,
+    "first_home": 81,
+    "multi_child": 54,
+    "parents": 16,
+    "institution": 80,
+    "newborn": 108,
+    "youth": 0,
+    "etc": 12
+   },
+   "types": [
+    {
+     "ty": "059.0000A",
+     "area": 59.0,
+     "general": 70,
+     "price": 44831,
+     "newlywed": 26,
+     "first_home": 40,
+     "multi_child": 26,
+     "parents": 8,
+     "institution": 40,
+     "newborn": 54,
+     "youth": 0,
+     "etc": 5
+    },
+    {
+     "ty": "059.0000B",
+     "area": 59.0,
+     "general": 38,
+     "price": 44794,
+     "newlywed": 14,
+     "first_home": 21,
+     "multi_child": 14,
+     "parents": 4,
+     "institution": 21,
+     "newborn": 28,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "081.0000A",
+     "area": 81.0,
+     "general": 20,
+     "price": 59352,
+     "newlywed": 9,
+     "first_home": 13,
+     "multi_child": 9,
+     "parents": 3,
+     "institution": 12,
+     "newborn": 17,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "081.0000B",
+     "area": 81.0,
+     "general": 11,
+     "price": 59374,
+     "newlywed": 5,
+     "first_home": 7,
+     "multi_child": 5,
+     "parents": 1,
+     "institution": 7,
+     "newborn": 9,
+     "youth": 0,
+     "etc": 1
     }
    ]
   }
