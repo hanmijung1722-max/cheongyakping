@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:57+09:00",
+ "updated": "2026-12-08T16:21+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -2823,10 +2823,10 @@
     "first_home": 109,
     "multi_child": 72,
     "parents": 22,
-    "institution": 123,
+    "institution": 109,
     "newborn": 145,
     "youth": 0,
-    "etc": 0
+    "etc": 14
    },
    "types": [
     {
@@ -2838,10 +2838,10 @@
      "first_home": 6,
      "multi_child": 3,
      "parents": 1,
-     "institution": 6,
+     "institution": 5,
      "newborn": 7,
      "youth": 0,
-     "etc": 0
+     "etc": 1
     },
     {
      "ty": "063.8300A",
@@ -2852,10 +2852,10 @@
      "first_home": 8,
      "multi_child": 5,
      "parents": 2,
-     "institution": 9,
+     "institution": 8,
      "newborn": 11,
      "youth": 0,
-     "etc": 0
+     "etc": 1
     },
     {
      "ty": "065.9900A",
@@ -2866,10 +2866,10 @@
      "first_home": 11,
      "multi_child": 8,
      "parents": 2,
-     "institution": 14,
+     "institution": 12,
      "newborn": 15,
      "youth": 0,
-     "etc": 0
+     "etc": 2
     },
     {
      "ty": "066.9700A",
@@ -2880,10 +2880,10 @@
      "first_home": 6,
      "multi_child": 4,
      "parents": 1,
-     "institution": 7,
+     "institution": 6,
      "newborn": 7,
      "youth": 0,
-     "etc": 0
+     "etc": 1
     },
     {
      "ty": "071.8800A",
@@ -2894,10 +2894,10 @@
      "first_home": 18,
      "multi_child": 12,
      "parents": 3,
-     "institution": 20,
+     "institution": 18,
      "newborn": 24,
      "youth": 0,
-     "etc": 0
+     "etc": 2
     },
     {
      "ty": "072.9800A",
@@ -2908,10 +2908,10 @@
      "first_home": 18,
      "multi_child": 12,
      "parents": 4,
-     "institution": 20,
+     "institution": 18,
      "newborn": 24,
      "youth": 0,
-     "etc": 0
+     "etc": 2
     },
     {
      "ty": "072.9800B",
@@ -2922,10 +2922,10 @@
      "first_home": 18,
      "multi_child": 12,
      "parents": 4,
-     "institution": 20,
+     "institution": 18,
      "newborn": 24,
      "youth": 0,
-     "etc": 0
+     "etc": 2
     },
     {
      "ty": "073.9900A",
@@ -2936,10 +2936,10 @@
      "first_home": 18,
      "multi_child": 12,
      "parents": 3,
-     "institution": 20,
+     "institution": 18,
      "newborn": 24,
      "youth": 0,
-     "etc": 0
+     "etc": 2
     },
     {
      "ty": "084.8100A",
@@ -2950,10 +2950,10 @@
      "first_home": 6,
      "multi_child": 4,
      "parents": 2,
-     "institution": 7,
+     "institution": 6,
      "newborn": 9,
      "youth": 0,
-     "etc": 0
+     "etc": 1
     }
    ]
   },
