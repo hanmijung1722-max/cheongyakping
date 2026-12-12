@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:16+09:00",
+ "updated": "2026-12-12T20:37+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -3257,6 +3257,370 @@
      "newborn": 9,
      "youth": 0,
      "etc": 1
+    }
+   ]
+  },
+  {
+   "id": "2026000644-2026000644",
+   "manage_no": "2026000644",
+   "pblanc_no": "2026000644",
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "region": "경기",
+   "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+   "units": 301,
+   "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
+   "developer": "한국토지주택공사 경기남부지역본부",
+   "move_in": "203004",
+   "phone": "16001004",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-11",
+     "end": "2026-12-11"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-21",
+     "end": "2027-01-04"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-05",
+     "end": "2027-01-05"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-15",
+     "end": "2027-01-15"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-04-06",
+     "end": "2027-04-08"
+    }
+   ],
+   "supply": {
+    "general": 27,
+    "newlywed": 11,
+    "first_home": 16,
+    "multi_child": 11,
+    "parents": 3,
+    "institution": 16,
+    "newborn": 22,
+    "youth": 0,
+    "etc": 4
+   },
+   "types": [
+    {
+     "ty": "051.0000A",
+     "area": 51.0,
+     "general": 3,
+     "price": 40534,
+     "newlywed": 2,
+     "first_home": 2,
+     "multi_child": 2,
+     "parents": 0,
+     "institution": 4,
+     "newborn": 4,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.0000A",
+     "area": 59.0,
+     "general": 12,
+     "price": 46665,
+     "newlywed": 5,
+     "first_home": 7,
+     "multi_child": 5,
+     "parents": 1,
+     "institution": 6,
+     "newborn": 9,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "059.0000B",
+     "area": 59.0,
+     "general": 12,
+     "price": 47048,
+     "newlywed": 4,
+     "first_home": 7,
+     "multi_child": 4,
+     "parents": 2,
+     "institution": 6,
+     "newborn": 9,
+     "youth": 0,
+     "etc": 1
+    }
+   ]
+  },
+  {
+   "id": "2026000635-2026000635",
+   "manage_no": "2026000635",
+   "pblanc_no": "2026000635",
+   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+   "region": "경기",
+   "address": "경기도 시흥시 은행동 289-31번지 일원",
+   "units": 3,
+   "builder": "에이치엘디앤아이한라 주식회사",
+   "developer": "신극동아파트 가로주택정비사업조합",
+   "move_in": "202701",
+   "phone": "0313184998",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635",
+   "kind": "민영",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-11",
+     "end": "2026-12-11"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-21",
+     "end": "2026-12-21"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-22",
+     "end": "2026-12-22"
+    },
+    {
+     "kind": "winner",
+     "start": "2026-12-29",
+     "end": "2026-12-29"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-09",
+     "end": "2027-01-11"
+    }
+   ],
+   "supply": {
+    "general": 3,
+    "newlywed": 0,
+    "first_home": 0,
+    "multi_child": 0,
+    "parents": 0,
+    "institution": 0,
+    "newborn": 0,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "039.1570",
+     "area": 39.16,
+     "general": 1,
+     "price": 30977,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "048.8190",
+     "area": 48.82,
+     "general": 1,
+     "price": 36500,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.0050B",
+     "area": 59.01,
+     "general": 1,
+     "price": 44600,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000610-2026000610",
+   "manage_no": "2026000610",
+   "pblanc_no": "2026000610",
+   "name": "남한산성입구역 한신더휴 아르크엘",
+   "region": "경기",
+   "address": "경기도 성남시 중원구 금광동 4071번지 일원",
+   "units": 140,
+   "builder": "한신공영(주)",
+   "developer": "금광동4071번지가로주택정비사업조합",
+   "move_in": "203005",
+   "phone": "16441140",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-11",
+     "end": "2026-12-11"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-21",
+     "end": "2026-12-21"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-22",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "winner",
+     "start": "2026-12-31",
+     "end": "2026-12-31"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-12",
+     "end": "2027-01-14"
+    }
+   ],
+   "supply": {
+    "general": 72,
+    "newlywed": 18,
+    "first_home": 8,
+    "multi_child": 14,
+    "parents": 4,
+    "institution": 12,
+    "newborn": 12,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "015.9900",
+     "area": 15.99,
+     "general": 1,
+     "price": 19540,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9900",
+     "area": 59.99,
+     "general": 11,
+     "price": 116310,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 2,
+     "parents": 0,
+     "institution": 2,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "075.9900A",
+     "area": 75.99,
+     "general": 8,
+     "price": 129270,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "075.9900B",
+     "area": 75.99,
+     "general": 18,
+     "price": 126700,
+     "newlywed": 6,
+     "first_home": 3,
+     "multi_child": 4,
+     "parents": 1,
+     "institution": 4,
+     "newborn": 4,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9900A",
+     "area": 84.99,
+     "general": 2,
+     "price": 138360,
+     "newlywed": 1,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9900B",
+     "area": 84.99,
+     "general": 18,
+     "price": 140380,
+     "newlywed": 5,
+     "first_home": 2,
+     "multi_child": 4,
+     "parents": 1,
+     "institution": 4,
+     "newborn": 4,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "104.9900",
+     "area": 104.99,
+     "general": 14,
+     "price": 149330,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 1,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
     }
    ]
   }
