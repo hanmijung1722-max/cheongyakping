@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:40+09:00",
+ "updated": "2026-12-17T10:59+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -1349,112 +1349,6 @@
      "parents": 0,
      "institution": 0,
      "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    }
-   ]
-  },
-  {
-   "id": "2026000560-2026000560",
-   "manage_no": "2026000560",
-   "pblanc_no": "2026000560",
-   "name": "해링턴 플레이스 문래",
-   "region": "서울",
-   "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
-   "units": 218,
-   "builder": "효성중공업 주식회사",
-   "developer": "우리자산신탁 주식회사",
-   "move_in": "203003",
-   "phone": "0234637774",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000560&pblancNo=2026000560",
-   "kind": "민영",
-   "reg": {
-    "spec": true,
-    "adj": true
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-23",
-     "end": "2026-11-23"
-    },
-    {
-     "kind": "first",
-     "start": "2026-11-24",
-     "end": "2026-11-25"
-    },
-    {
-     "kind": "second",
-     "start": "2026-11-26",
-     "end": "2026-11-26"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-12-02",
-     "end": "2026-12-02"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-14",
-     "end": "2026-12-16"
-    }
-   ],
-   "supply": {
-    "general": 101,
-    "newlywed": 32,
-    "first_home": 15,
-    "multi_child": 21,
-    "parents": 7,
-    "institution": 21,
-    "newborn": 21,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "084.9409A",
-     "area": 84.94,
-     "general": 51,
-     "price": 182700,
-     "newlywed": 16,
-     "first_home": 7,
-     "multi_child": 11,
-     "parents": 3,
-     "institution": 11,
-     "newborn": 11,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9708B",
-     "area": 84.97,
-     "general": 25,
-     "price": 178500,
-     "newlywed": 8,
-     "first_home": 4,
-     "multi_child": 5,
-     "parents": 2,
-     "institution": 5,
-     "newborn": 5,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9894C",
-     "area": 84.99,
-     "general": 25,
-     "price": 177500,
-     "newlywed": 8,
-     "first_home": 4,
-     "multi_child": 5,
-     "parents": 2,
-     "institution": 5,
-     "newborn": 5,
      "youth": 0,
      "etc": 0
     }
