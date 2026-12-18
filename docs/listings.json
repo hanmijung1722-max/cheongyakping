@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:59+09:00",
+ "updated": "2026-12-18T10:05+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -40,93 +40,6 @@
   }
  },
  "listings": [
-  {
-   "id": "2026820011-2026820011",
-   "manage_no": "2026820011",
-   "pblanc_no": "2026820011",
-   "name": "시흥하중지구 A-4블록 신혼희망타운(공공분양) 추가입주자모집",
-   "region": "경기",
-   "address": "경기도 시흥시 하중동 일원 (시흥하중 공공주택지구 내 A-4블록)",
-   "units": 61,
-   "builder": "한신공영(주)",
-   "developer": "한국토지주택공사 경기남부지역본부",
-   "move_in": "202807",
-   "phone": "16001004",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820011&pblancNo=2026820011",
-   "kind": "국민",
-   "reg": {
-    "spec": false,
-    "adj": false
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-09-18",
-     "end": "2026-09-18"
-    },
-    {
-     "kind": "first",
-     "start": "2026-09-28",
-     "end": "2026-09-28"
-    },
-    {
-     "kind": "second",
-     "start": "2026-09-29",
-     "end": "2026-09-29"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-10-08",
-     "end": "2026-10-08"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-29",
-     "end": "2026-12-30"
-    }
-   ],
-   "supply": {
-    "general": 0,
-    "newlywed": 0,
-    "first_home": 0,
-    "multi_child": 0,
-    "parents": 0,
-    "institution": 0,
-    "newborn": 0,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "055.0000O",
-     "area": 55.0,
-     "general": 0,
-     "price": 36707,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "056.0000O",
-     "area": 56.0,
-     "general": 0,
-     "price": 39358,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    }
-   ]
-  },
   {
    "id": "2026000373-2026000373",
    "manage_no": "2026000373",
@@ -3367,6 +3280,324 @@
      "newborn": 0,
      "youth": 0,
      "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000646-2026000646",
+   "manage_no": "2026000646",
+   "pblanc_no": "2026000646",
+   "name": "힐스테이트 고덕엘리스트 A35BL",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구  A35BL)",
+   "units": 753,
+   "builder": "현대건설 주식회사, 금호건설 주식회사, 계룡건설산업 주식회사, 주식회사 다원앤컴퍼니, 에스씨건설 주식회사",
+   "developer": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "move_in": "203006",
+   "phone": "03180299099",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-22",
+     "end": "2026-12-22"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-04",
+     "end": "2027-01-04"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-02-15",
+     "end": "2027-02-18"
+    }
+   ],
+   "supply": {
+    "general": 189,
+    "newlywed": 76,
+    "first_home": 112,
+    "multi_child": 76,
+    "parents": 22,
+    "institution": 111,
+    "newborn": 152,
+    "youth": 0,
+    "etc": 15
+   },
+   "types": [
+    {
+     "ty": "084.9700A",
+     "area": 84.97,
+     "general": 127,
+     "price": 57936,
+     "newlywed": 52,
+     "first_home": 78,
+     "multi_child": 52,
+     "parents": 15,
+     "institution": 77,
+     "newborn": 104,
+     "youth": 0,
+     "etc": 10
+    },
+    {
+     "ty": "084.9700B",
+     "area": 84.97,
+     "general": 41,
+     "price": 57261,
+     "newlywed": 16,
+     "first_home": 23,
+     "multi_child": 16,
+     "parents": 5,
+     "institution": 23,
+     "newborn": 32,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "084.9700C",
+     "area": 84.97,
+     "general": 21,
+     "price": 57267,
+     "newlywed": 8,
+     "first_home": 11,
+     "multi_child": 8,
+     "parents": 2,
+     "institution": 11,
+     "newborn": 16,
+     "youth": 0,
+     "etc": 2
+    }
+   ]
+  },
+  {
+   "id": "2026000645-2026000645",
+   "manage_no": "2026000645",
+   "pblanc_no": "2026000645",
+   "name": "힐스테이트 고덕엘리스트 A34BL",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕구제화계획지구 34BL)",
+   "units": 679,
+   "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "developer": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "move_in": "203006",
+   "phone": "03180299099",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-22",
+     "end": "2026-12-22"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-05",
+     "end": "2027-01-05"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-02-15",
+     "end": "2027-02-18"
+    }
+   ],
+   "supply": {
+    "general": 182,
+    "newlywed": 66,
+    "first_home": 101,
+    "multi_child": 66,
+    "parents": 20,
+    "institution": 99,
+    "newborn": 132,
+    "youth": 0,
+    "etc": 13
+   },
+   "types": [
+    {
+     "ty": "058.1400A",
+     "area": 58.14,
+     "general": 116,
+     "price": 45398,
+     "newlywed": 44,
+     "first_home": 67,
+     "multi_child": 44,
+     "parents": 13,
+     "institution": 66,
+     "newborn": 88,
+     "youth": 0,
+     "etc": 8
+    },
+    {
+     "ty": "058.4900B",
+     "area": 58.49,
+     "general": 37,
+     "price": 44989,
+     "newlywed": 12,
+     "first_home": 19,
+     "multi_child": 12,
+     "parents": 4,
+     "institution": 18,
+     "newborn": 24,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "058.1600C",
+     "area": 58.16,
+     "general": 29,
+     "price": 44725,
+     "newlywed": 10,
+     "first_home": 15,
+     "multi_child": 10,
+     "parents": 3,
+     "institution": 15,
+     "newborn": 20,
+     "youth": 0,
+     "etc": 2
+    }
+   ]
+  },
+  {
+   "id": "2026000640-2026000640",
+   "manage_no": "2026000640",
+   "pblanc_no": "2026000640",
+   "name": "힐스테이트 고덕엘리스트 A31BL",
+   "region": "경기",
+   "address": "경기도 평택시 고덕동 고덕면 일원(평택고덕국제화계획지구 A31BL)",
+   "units": 690,
+   "builder": "현대건설(주), 금호건설 주식회사, 계룡건설산업(주), (주)다원앤컴퍼니, 에스씨건설(주)",
+   "developer": "한국토지주택공사 경기남부지역본부,현대건설(주),금호건설주식회사,계룡건설산업(주),(주)다원앤컴퍼니,에스씨건설(주)",
+   "move_in": "202907",
+   "phone": "03180299099",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-17",
+     "end": "2026-12-17"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-22",
+     "end": "2026-12-22"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-02-15",
+     "end": "2027-02-18"
+    }
+   ],
+   "supply": {
+    "general": 179,
+    "newlywed": 68,
+    "first_home": 103,
+    "multi_child": 68,
+    "parents": 21,
+    "institution": 102,
+    "newborn": 136,
+    "youth": 0,
+    "etc": 13
+   },
+   "types": [
+    {
+     "ty": "084.9700A",
+     "area": 84.97,
+     "general": 116,
+     "price": 57146,
+     "newlywed": 46,
+     "first_home": 70,
+     "multi_child": 46,
+     "parents": 14,
+     "institution": 69,
+     "newborn": 92,
+     "youth": 0,
+     "etc": 9
+    },
+    {
+     "ty": "084.9700B",
+     "area": 84.97,
+     "general": 36,
+     "price": 56578,
+     "newlywed": 16,
+     "first_home": 22,
+     "multi_child": 16,
+     "parents": 5,
+     "institution": 23,
+     "newborn": 32,
+     "youth": 0,
+     "etc": 3
+    },
+    {
+     "ty": "084.9700C",
+     "area": 84.97,
+     "general": 27,
+     "price": 56657,
+     "newlywed": 6,
+     "first_home": 11,
+     "multi_child": 6,
+     "parents": 2,
+     "institution": 10,
+     "newborn": 12,
+     "youth": 0,
+     "etc": 1
     }
    ]
   }
