@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:05+09:00",
+ "updated": "2026-12-19T09:57+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -1398,126 +1398,6 @@
      "newborn": 23,
      "youth": 0,
      "etc": 12
-    }
-   ]
-  },
-  {
-   "id": "2026000505-2026000505",
-   "manage_no": "2026000505",
-   "pblanc_no": "2026000505",
-   "name": "경희궁 에피트",
-   "region": "서울",
-   "address": "서울특별시 종로구 교남동 28번지 일원",
-   "units": 134,
-   "builder": "에이치엘디앤아이한라 주식회사",
-   "developer": "한국투자부동산신탁 주식회사",
-   "move_in": "203008",
-   "phone": "023032280",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000505&pblancNo=2026000505",
-   "kind": "민영",
-   "reg": {
-    "spec": true,
-    "adj": true
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-11-13",
-     "end": "2026-11-13"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-25",
-     "end": "2026-11-25"
-    },
-    {
-     "kind": "first",
-     "start": "2026-11-26",
-     "end": "2026-11-27"
-    },
-    {
-     "kind": "second",
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-12-04",
-     "end": "2026-12-04"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-16",
-     "end": "2026-12-18"
-    }
-   ],
-   "supply": {
-    "general": 62,
-    "newlywed": 20,
-    "first_home": 9,
-    "multi_child": 13,
-    "parents": 4,
-    "institution": 13,
-    "newborn": 13,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "039.9342",
-     "area": 39.93,
-     "general": 5,
-     "price": 118241,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "059.9926",
-     "area": 59.99,
-     "general": 13,
-     "price": 189843,
-     "newlywed": 5,
-     "first_home": 1,
-     "multi_child": 3,
-     "parents": 1,
-     "institution": 5,
-     "newborn": 3,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9794A",
-     "area": 84.98,
-     "general": 25,
-     "price": 257484,
-     "newlywed": 8,
-     "first_home": 4,
-     "multi_child": 5,
-     "parents": 2,
-     "institution": 4,
-     "newborn": 5,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9940B",
-     "area": 84.99,
-     "general": 19,
-     "price": 251744,
-     "newlywed": 7,
-     "first_home": 4,
-     "multi_child": 5,
-     "parents": 1,
-     "institution": 4,
-     "newborn": 5,
-     "youth": 0,
-     "etc": 0
     }
    ]
   },
@@ -3598,6 +3478,185 @@
      "newborn": 12,
      "youth": 0,
      "etc": 1
+    }
+   ]
+  },
+  {
+   "id": "2026000648-2026000648",
+   "manage_no": "2026000648",
+   "pblanc_no": "2026000648",
+   "name": "수원당수지구 B-3블록 공공분양주택",
+   "region": "경기",
+   "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록",
+   "units": 394,
+   "builder": "주식회사 대광건영, 주식회사 무진종합건설, 주식회사 케이디",
+   "developer": "한국토지주택공사 경기남부지역본부",
+   "move_in": "202907",
+   "phone": "0312975229",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-18",
+     "end": "2026-12-18"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-28",
+     "end": "2026-12-29"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-14",
+     "end": "2027-01-14"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-04-06",
+     "end": "2027-04-09"
+    }
+   ],
+   "supply": {
+    "general": 99,
+    "newlywed": 41,
+    "first_home": 59,
+    "multi_child": 41,
+    "parents": 11,
+    "institution": 58,
+    "newborn": 80,
+    "youth": 0,
+    "etc": 5
+   },
+   "types": [
+    {
+     "ty": "059.0000A",
+     "area": 59.0,
+     "general": 37,
+     "price": 50801,
+     "newlywed": 15,
+     "first_home": 22,
+     "multi_child": 15,
+     "parents": 4,
+     "institution": 21,
+     "newborn": 30,
+     "youth": 0,
+     "etc": 2
+    },
+    {
+     "ty": "074.0000A",
+     "area": 74.0,
+     "general": 38,
+     "price": 61976,
+     "newlywed": 16,
+     "first_home": 22,
+     "multi_child": 16,
+     "parents": 4,
+     "institution": 22,
+     "newborn": 30,
+     "youth": 0,
+     "etc": 2
+    },
+    {
+     "ty": "084.0000A",
+     "area": 84.0,
+     "general": 24,
+     "price": 72515,
+     "newlywed": 10,
+     "first_home": 15,
+     "multi_child": 10,
+     "parents": 3,
+     "institution": 15,
+     "newborn": 20,
+     "youth": 0,
+     "etc": 1
+    }
+   ]
+  },
+  {
+   "id": "2026000642-2026000642",
+   "manage_no": "2026000642",
+   "pblanc_no": "2026000642",
+   "name": "지웰 엘리움 양주 덕계역(2회차)",
+   "region": "경기",
+   "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)",
+   "units": 240,
+   "builder": "대방산업개발 주식회사",
+   "developer": "주식회사 신영피에프브이제3호",
+   "move_in": "202904",
+   "phone": "15330554",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+   "kind": "민영",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-18",
+     "end": "2026-12-18"
+    },
+    {
+     "kind": "special",
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    {
+     "kind": "first",
+     "start": "2026-12-29",
+     "end": "2026-12-29"
+    },
+    {
+     "kind": "second",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-18",
+     "end": "2027-01-20"
+    }
+   ],
+   "supply": {
+    "general": 108,
+    "newlywed": 36,
+    "first_home": 17,
+    "multi_child": 24,
+    "parents": 7,
+    "institution": 24,
+    "newborn": 24,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "049.9922",
+     "area": 49.99,
+     "general": 108,
+     "price": 35100,
+     "newlywed": 36,
+     "first_home": 17,
+     "multi_child": 24,
+     "parents": 7,
+     "institution": 24,
+     "newborn": 24,
+     "youth": 0,
+     "etc": 0
     }
    ]
   }
