@@ -1,5 +1,48 @@
 [
  {
+  "name": "영등포자이 디그니티(조합원 취소분)",
+  "rows": [
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000651",
+    "HOUSE_TY": "059.9921A",
+    "INSTT_RECOMEND_HSHLDCO": 0,
+    "LFE_FRST_HSHLDCO": 0,
+    "LTTOT_TOP_AMOUNT": "183400",
+    "MNYCH_HSHLDCO": 0,
+    "MODEL_NO": "01",
+    "NWBB_HSHLDCO": 0,
+    "NWWDS_HSHLDCO": 0,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+    "PBLANC_NO": "2026000651",
+    "SPSPLY_HSHLDCO": 0,
+    "SUPLY_AR": "80.5214",
+    "SUPLY_HSHLDCO": 1,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   },
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000651",
+    "HOUSE_TY": "059.9318C",
+    "INSTT_RECOMEND_HSHLDCO": 0,
+    "LFE_FRST_HSHLDCO": 0,
+    "LTTOT_TOP_AMOUNT": "183400",
+    "MNYCH_HSHLDCO": 0,
+    "MODEL_NO": "02",
+    "NWBB_HSHLDCO": 0,
+    "NWWDS_HSHLDCO": 0,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+    "PBLANC_NO": "2026000651",
+    "SPSPLY_HSHLDCO": 0,
+    "SUPLY_AR": "80.6452",
+    "SUPLY_HSHLDCO": 1,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   }
+  ]
+ },
+ {
   "name": "장안 솔렌시아 아파트",
   "rows": [
    {
@@ -82,49 +125,6 @@
     "SUPLY_HSHLDCO": 16,
     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
     "YGMN_HSHLDCO": 0
-   }
-  ]
- },
- {
-  "name": "고덕강일지구 3단지 토지임대부(본청약)",
-  "rows": [
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000373",
-    "HOUSE_TY": "049.0000A",
-    "INSTT_RECOMEND_HSHLDCO": 0,
-    "LFE_FRST_HSHLDCO": 3,
-    "LTTOT_TOP_AMOUNT": "30800",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "01",
-    "NWBB_HSHLDCO": 9,
-    "NWWDS_HSHLDCO": 3,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000373",
-    "SPSPLY_HSHLDCO": 18,
-    "SUPLY_AR": "72.5400",
-    "SUPLY_HSHLDCO": 5,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 3
-   },
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000373",
-    "HOUSE_TY": "049.0000B",
-    "INSTT_RECOMEND_HSHLDCO": 0,
-    "LFE_FRST_HSHLDCO": 1,
-    "LTTOT_TOP_AMOUNT": "30800",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "02",
-    "NWBB_HSHLDCO": 3,
-    "NWWDS_HSHLDCO": 1,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000373",
-    "SPSPLY_HSHLDCO": 6,
-    "SUPLY_AR": "72.5600",
-    "SUPLY_HSHLDCO": 2,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 1
    }
   ]
  }

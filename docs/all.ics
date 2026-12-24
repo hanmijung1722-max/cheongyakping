@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2026000373-2026000373-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261106
 SUMMARY:[1순위] 고덕강일지구 3단지 토지임대부(본청약)
@@ -27,7 +27,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000373-2026000373-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:[2순위] 고덕강일지구 3단지 토지임대부(본청약)
@@ -45,7 +45,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000373-2026000373-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[발표] 고덕강일지구 3단지 토지임대부(본청약)
@@ -63,7 +63,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000373-2026000373-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270403
 SUMMARY:[계약] 고덕강일지구 3단지 토지임대부(본청약)
@@ -81,7 +81,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820012-2026820012-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:[1순위] 시흥하중지구 A1블록 신혼희망타운(공공분
@@ -100,7 +100,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820012-2026820012-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[2순위] 시흥하중지구 A1블록 신혼희망타운(공공분
@@ -119,7 +119,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820012-2026820012-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[발표] 시흥하중지구 A1블록 신혼희망타운(공공분
@@ -138,7 +138,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820012-2026820012-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270219
 SUMMARY:[계약] 시흥하중지구 A1블록 신혼희망타운(공공분
@@ -157,7 +157,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000531-2026000531-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261117
 SUMMARY:[1순위] 시흥거모지구 S-1블록 공공분양(본청약)
@@ -175,7 +175,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000531-2026000531-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:[2순위] 시흥거모지구 S-1블록 공공분양(본청약)
@@ -193,7 +193,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000531-2026000531-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:[발표] 시흥거모지구 S-1블록 공공분양(본청약)
@@ -211,7 +211,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000531-2026000531-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270204
 SUMMARY:[계약] 시흥거모지구 S-1블록 공공분양(본청약)
@@ -229,7 +229,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000533-2026000533-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261118
 SUMMARY:[1순위] 안산신길2지구 B-1블록 공공분양주택(본청
@@ -248,7 +248,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000533-2026000533-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[2순위] 안산신길2지구 B-1블록 공공분양주택(본청
@@ -267,7 +267,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000533-2026000533-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[발표] 안산신길2지구 B-1블록 공공분양주택(본청약
@@ -286,7 +286,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000533-2026000533-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:[계약] 안산신길2지구 B-1블록 공공분양주택(본청약
@@ -304,91 +304,8 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
  anageNo=2026000533&pblancNo=2026000533
 END:VEVENT
 BEGIN:VEVENT
-UID:2026000528-2026000528-special@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-SUMMARY:[특공] 광교 자연앤 센트레빌(A17BL) 공공분양주택
-LOCATION:경기도 수원시 영통구 원천동 633번지 일원
-DESCRIPTION:특별공급 접수: 신혼부부·생애최초 등 조건이 
- 맞으면 먼저 신청할 수 있어요.\n경기도 수원시 영통구 
- 원천동 633번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/
- selectAPTLttotPblancDetail.do?houseManageNo=2026000528&pblancNo=2026000528
- \n※ 신청 전 입주자 모집공고문에서 자격과 일정을 꼭 
- 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000528&pblancNo=2026000528
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000528-2026000528-first@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-SUMMARY:[1순위] 광교 자연앤 센트레빌(A17BL) 공공분양주택
-LOCATION:경기도 수원시 영통구 원천동 633번지 일원
-DESCRIPTION:1순위 접수: 청약통장 요건을 갖춘 분들이 신청
- 하는 일반공급 첫 번째 기회예요.\n경기도 수원시 영통
- 구 원천동 633번지 일원\n공고문: https://www.applyhome.co.kr/ai/
- aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000528&pblancNo=202600
- 0528\n※ 신청 전 입주자 모집공고문에서 자격과 일정을 
- 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000528&pblancNo=2026000528
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000528-2026000528-second@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261111
-DTEND;VALUE=DATE:20261112
-SUMMARY:[2순위] 광교 자연앤 센트레빌(A17BL) 공공분양주택
-LOCATION:경기도 수원시 영통구 원천동 633번지 일원
-DESCRIPTION:2순위 접수: 1순위에서 마감되지 않았을 때 이어
- 지는 신청 기회예요.\n경기도 수원시 영통구 원천동 633
- 번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLtto
- tPblancDetail.do?houseManageNo=2026000528&pblancNo=2026000528\n※ 신청 
- 전 입주자 모집공고문에서 자격과 일정을 꼭 확인하세
- 요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000528&pblancNo=2026000528
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000528-2026000528-winner@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:[발표] 광교 자연앤 센트레빌(A17BL) 공공분양주택
-LOCATION:경기도 수원시 영통구 원천동 633번지 일원
-DESCRIPTION:당첨자 발표: 청약홈 등에서 당첨 여부를 확인
- 할 수 있어요.\n경기도 수원시 영통구 원천동 633번지 일
- 원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDet
- ail.do?houseManageNo=2026000528&pblancNo=2026000528\n※ 신청 전 입주
- 자 모집공고문에서 자격과 일정을 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000528&pblancNo=2026000528
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000528-2026000528-contract@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261224
-SUMMARY:[계약] 광교 자연앤 센트레빌(A17BL) 공공분양주택
-LOCATION:경기도 수원시 영통구 원천동 633번지 일원
-DESCRIPTION:계약 체결: 당첨자가 서류를 내고 계약금을 납
- 부하는 기간이에요.\n경기도 수원시 영통구 원천동 633번
- 지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPb
- lancDetail.do?houseManageNo=2026000528&pblancNo=2026000528\n※ 신청 전
-  입주자 모집공고문에서 자격과 일정을 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000528&pblancNo=2026000528
-END:VEVENT
-BEGIN:VEVENT
 UID:2026000527-2026000527-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:[특공] 광교 자연앤 센트레빌(A17BL) 지분적립형 분
@@ -406,7 +323,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000527-2026000527-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:[1순위] 광교 자연앤 센트레빌(A17BL) 지분적립형 분
@@ -424,7 +341,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000527-2026000527-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:[2순위] 광교 자연앤 센트레빌(A17BL) 지분적립형 분
@@ -442,7 +359,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000527-2026000527-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[발표] 광교 자연앤 센트레빌(A17BL) 지분적립형 분
@@ -459,7 +376,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000527-2026000527-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270128
 SUMMARY:[계약] 광교 자연앤 센트레빌(A17BL) 지분적립형 분
@@ -476,7 +393,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820014-2026820014-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:[1순위] 남양주왕숙 A-2블록 신혼희망타운(공공분양
@@ -496,7 +413,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820014-2026820014-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:[2순위] 남양주왕숙 A-2블록 신혼희망타운(공공분양
@@ -515,7 +432,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820014-2026820014-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:[발표] 남양주왕숙 A-2블록 신혼희망타운(공공분양)
@@ -534,7 +451,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820014-2026820014-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270203
 SUMMARY:[계약] 남양주왕숙 A-2블록 신혼희망타운(공공분양)
@@ -553,7 +470,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820015-2026820015-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261127
 SUMMARY:[1순위] 시흥 거모 아테라(시흥거모 A-6BL) 신혼희망
@@ -571,7 +488,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820015-2026820015-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:[2순위] 시흥 거모 아테라(시흥거모 A-6BL) 신혼희망
@@ -588,7 +505,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820015-2026820015-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[발표] 시흥 거모 아테라(시흥거모 A-6BL) 신혼희망
@@ -605,7 +522,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820015-2026820015-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
 SUMMARY:[계약] 시흥 거모 아테라(시흥거모 A-6BL) 신혼희망
@@ -622,7 +539,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820013-2026820013-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261124
 SUMMARY:[1순위] 안산신길2 A-6블록 신혼희망타운(공공분양)(
@@ -641,7 +558,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820013-2026820013-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[2순위] 안산신길2 A-6블록 신혼희망타운(공공분양)(
@@ -660,7 +577,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820013-2026820013-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[발표] 안산신길2 A-6블록 신혼희망타운(공공분양)(
@@ -679,7 +596,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026820013-2026820013-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270403
 SUMMARY:[계약] 안산신길2 A-6블록 신혼희망타운(공공분양)(
@@ -698,7 +615,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000457-2026000457-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[특공] 부천대장 하우스토리 디센트(부천대장지구 
@@ -718,7 +635,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000457-2026000457-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:[1순위] 부천대장 하우스토리 디센트(부천대장지구
@@ -738,7 +655,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000457-2026000457-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:[2순위] 부천대장 하우스토리 디센트(부천대장지구
@@ -757,7 +674,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000457-2026000457-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[발표] 부천대장 하우스토리 디센트(부천대장지구 
@@ -776,7 +693,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000457-2026000457-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
 SUMMARY:[계약] 부천대장 하우스토리 디센트(부천대장지구 
@@ -794,176 +711,8 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
  anageNo=2026000457&pblancNo=2026000457
 END:VEVENT
 BEGIN:VEVENT
-UID:2026000591-2026000591-special@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[특공] 소사 휴먼빌
-LOCATION:경기도 부천시 소사구 소사본동 277-30번지 일원
-DESCRIPTION:특별공급 접수: 신혼부부·생애최초 등 조건이 
- 맞으면 먼저 신청할 수 있어요.\n경기도 부천시 소사구 
- 소사본동 277-30번지 일원\n공고문: https://www.applyhome.co.kr/a
- i/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026
- 000591\n※ 신청 전 입주자 모집공고문에서 자격과 일정을
-  꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000591&pblancNo=2026000591
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000591-2026000591-first@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[1순위] 소사 휴먼빌
-LOCATION:경기도 부천시 소사구 소사본동 277-30번지 일원
-DESCRIPTION:1순위 접수: 청약통장 요건을 갖춘 분들이 신청
- 하는 일반공급 첫 번째 기회예요.\n경기도 부천시 소사
- 구 소사본동 277-30번지 일원\n공고문: https://www.applyhome.co.
- kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=
- 2026000591\n※ 신청 전 입주자 모집공고문에서 자격과 일
- 정을 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000591&pblancNo=2026000591
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000591-2026000591-second@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[2순위] 소사 휴먼빌
-LOCATION:경기도 부천시 소사구 소사본동 277-30번지 일원
-DESCRIPTION:2순위 접수: 1순위에서 마감되지 않았을 때 이어
- 지는 신청 기회예요.\n경기도 부천시 소사구 소사본동 27
- 7-30번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPT
- LttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591\n※ 신
- 청 전 입주자 모집공고문에서 자격과 일정을 꼭 확인하
- 세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000591&pblancNo=2026000591
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000591-2026000591-winner@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:[발표] 소사 휴먼빌
-LOCATION:경기도 부천시 소사구 소사본동 277-30번지 일원
-DESCRIPTION:당첨자 발표: 청약홈 등에서 당첨 여부를 확인
- 할 수 있어요.\n경기도 부천시 소사구 소사본동 277-30번
- 지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPb
- lancDetail.do?houseManageNo=2026000591&pblancNo=2026000591\n※ 신청 전
-  입주자 모집공고문에서 자격과 일정을 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000591&pblancNo=2026000591
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000591-2026000591-contract@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261224
-SUMMARY:[계약] 소사 휴먼빌
-LOCATION:경기도 부천시 소사구 소사본동 277-30번지 일원
-DESCRIPTION:계약 체결: 당첨자가 서류를 내고 계약금을 납
- 부하는 기간이에요.\n경기도 부천시 소사구 소사본동 277
- -30번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTL
- ttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591\n※ 신
- 청 전 입주자 모집공고문에서 자격과 일정을 꼭 확인하
- 세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000591&pblancNo=2026000591
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000585-2026000585-special@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:[특공] 고양 한신더휴 퍼스트원
-LOCATION:경기도 고양시 덕양구 행신동 173-1번지 일원
-DESCRIPTION:특별공급 접수: 신혼부부·생애최초 등 조건이 
- 맞으면 먼저 신청할 수 있어요.\n경기도 고양시 덕양구 
- 행신동 173-1번지 일원\n공고문: https://www.applyhome.co.kr/ai/ai
- a/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=20260005
- 85\n※ 신청 전 입주자 모집공고문에서 자격과 일정을 꼭
-  확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000585-2026000585-first@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[1순위] 고양 한신더휴 퍼스트원
-LOCATION:경기도 고양시 덕양구 행신동 173-1번지 일원
-DESCRIPTION:1순위 접수: 청약통장 요건을 갖춘 분들이 신청
- 하는 일반공급 첫 번째 기회예요.\n경기도 고양시 덕양
- 구 행신동 173-1번지 일원\n공고문: https://www.applyhome.co.kr/a
- i/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026
- 000585\n※ 신청 전 입주자 모집공고문에서 자격과 일정을
-  꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000585-2026000585-second@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[2순위] 고양 한신더휴 퍼스트원
-LOCATION:경기도 고양시 덕양구 행신동 173-1번지 일원
-DESCRIPTION:2순위 접수: 1순위에서 마감되지 않았을 때 이어
- 지는 신청 기회예요.\n경기도 고양시 덕양구 행신동 173-1
- 번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLtto
- tPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585\n※ 신청 
- 전 입주자 모집공고문에서 자격과 일정을 꼭 확인하세
- 요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000585-2026000585-winner@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:[발표] 고양 한신더휴 퍼스트원
-LOCATION:경기도 고양시 덕양구 행신동 173-1번지 일원
-DESCRIPTION:당첨자 발표: 청약홈 등에서 당첨 여부를 확인
- 할 수 있어요.\n경기도 고양시 덕양구 행신동 173-1번지 
- 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblanc
- Detail.do?houseManageNo=2026000585&pblancNo=2026000585\n※ 신청 전 입
- 주자 모집공고문에서 자격과 일정을 꼭 확인하세요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-END:VEVENT
-BEGIN:VEVENT
-UID:2026000585-2026000585-contract@cheongyakping
-DTSTAMP:20261223T015215Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261224
-SUMMARY:[계약] 고양 한신더휴 퍼스트원
-LOCATION:경기도 고양시 덕양구 행신동 173-1번지 일원
-DESCRIPTION:계약 체결: 당첨자가 서류를 내고 계약금을 납
- 부하는 기간이에요.\n경기도 고양시 덕양구 행신동 173-1
- 번지 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLtto
- tPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585\n※ 신청 
- 전 입주자 모집공고문에서 자격과 일정을 꼭 확인하세
- 요.
-TRANSP:TRANSPARENT
-URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
- anageNo=2026000585&pblancNo=2026000585
-END:VEVENT
-BEGIN:VEVENT
 UID:2026000575-2026000575-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[특공] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공
@@ -982,7 +731,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000575-2026000575-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[1순위] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공
@@ -1001,7 +750,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000575-2026000575-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:[2순위] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공
@@ -1020,7 +769,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000575-2026000575-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[발표] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공
@@ -1039,7 +788,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000575-2026000575-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270218
 SUMMARY:[계약] 왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공
@@ -1058,7 +807,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000612-2026000612-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261209
 SUMMARY:[특공] 용인반도체클러스터 동일하이빌 파크밸리 2
@@ -1077,7 +826,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000612-2026000612-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[1순위] 용인반도체클러스터 동일하이빌 파크밸리 
@@ -1096,7 +845,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000612-2026000612-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[2순위] 용인반도체클러스터 동일하이빌 파크밸리 
@@ -1115,7 +864,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000612-2026000612-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[발표] 용인반도체클러스터 동일하이빌 파크밸리 2
@@ -1134,7 +883,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000612-2026000612-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 SUMMARY:[계약] 용인반도체클러스터 동일하이빌 파크밸리 2
@@ -1153,7 +902,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000611-2026000611-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261209
 SUMMARY:[1순위] 병점복합타운 주복1블록 공공분양
@@ -1171,7 +920,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000611-2026000611-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261211
 SUMMARY:[2순위] 병점복합타운 주복1블록 공공분양
@@ -1189,7 +938,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000611-2026000611-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[발표] 병점복합타운 주복1블록 공공분양
@@ -1207,7 +956,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000611-2026000611-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270313
 SUMMARY:[계약] 병점복합타운 주복1블록 공공분양
@@ -1225,7 +974,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000547-2026000547-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[특공] 서초 롯데캐슬 아트팰리스
@@ -1242,7 +991,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000547-2026000547-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:[1순위] 서초 롯데캐슬 아트팰리스
@@ -1259,7 +1008,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000547-2026000547-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[2순위] 서초 롯데캐슬 아트팰리스
@@ -1275,7 +1024,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000547-2026000547-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[발표] 서초 롯데캐슬 아트팰리스
@@ -1291,7 +1040,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000547-2026000547-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:[계약] 서초 롯데캐슬 아트팰리스
@@ -1307,7 +1056,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000595-2026000595-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261216
 SUMMARY:[특공] 용인반도체클러스터 라온프라이빗 파크원
@@ -1325,7 +1074,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000595-2026000595-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[1순위] 용인반도체클러스터 라온프라이빗 파크원
@@ -1343,7 +1092,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000595-2026000595-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[2순위] 용인반도체클러스터 라온프라이빗 파크원
@@ -1361,7 +1110,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000595-2026000595-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[발표] 용인반도체클러스터 라온프라이빗 파크원
@@ -1379,7 +1128,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000595-2026000595-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:[계약] 용인반도체클러스터 라온프라이빗 파크원
@@ -1397,7 +1146,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000619-2026000619-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[1순위] 용인 양지 서희스타힐스 하이뷰(조합원취
@@ -1416,7 +1165,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000619-2026000619-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[2순위] 용인 양지 서희스타힐스 하이뷰(조합원취
@@ -1435,7 +1184,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000619-2026000619-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[발표] 용인 양지 서희스타힐스 하이뷰(조합원취소
@@ -1454,7 +1203,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000619-2026000619-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:[계약] 용인 양지 서희스타힐스 하이뷰(조합원취소
@@ -1473,7 +1222,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000618-2026000618-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[특공] 의왕역 한신더휴(조합원 취소분)
@@ -1490,7 +1239,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000618-2026000618-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:[1순위] 의왕역 한신더휴(조합원 취소분)
@@ -1507,7 +1256,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000618-2026000618-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[2순위] 의왕역 한신더휴(조합원 취소분)
@@ -1523,7 +1272,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000618-2026000618-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[발표] 의왕역 한신더휴(조합원 취소분)
@@ -1539,7 +1288,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000618-2026000618-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270107
 SUMMARY:[계약] 의왕역 한신더휴(조합원 취소분)
@@ -1555,7 +1304,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000621-2026000621-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:[1순위] 의정부법조타운지구 S1블록 공공분양주택
@@ -1573,7 +1322,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000621-2026000621-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 SUMMARY:[2순위] 의정부법조타운지구 S1블록 공공분양주택
@@ -1591,7 +1340,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000621-2026000621-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[발표] 의정부법조타운지구 S1블록 공공분양주택
@@ -1609,7 +1358,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000621-2026000621-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270401
 SUMMARY:[계약] 의정부법조타운지구 S1블록 공공분양주택
@@ -1627,7 +1376,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000617-2026000617-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 SUMMARY:[1순위] 의정부법조타운지구 S3블록 공공분양주택
@@ -1645,7 +1394,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000617-2026000617-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 SUMMARY:[2순위] 의정부법조타운지구 S3블록 공공분양주택
@@ -1663,7 +1412,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000617-2026000617-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[발표] 의정부법조타운지구 S3블록 공공분양주택
@@ -1681,7 +1430,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000617-2026000617-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270401
 SUMMARY:[계약] 의정부법조타운지구 S3블록 공공분양주택
@@ -1699,7 +1448,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000644-2026000644-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270105
 SUMMARY:[1순위] 시흥거모지구 A-10블록 공공분양주택(본청
@@ -1718,7 +1467,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000644-2026000644-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[2순위] 시흥거모지구 A-10블록 공공분양주택(본청
@@ -1737,7 +1486,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000644-2026000644-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:[발표] 시흥거모지구 A-10블록 공공분양주택(본청약
@@ -1756,7 +1505,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000644-2026000644-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270409
 SUMMARY:[계약] 시흥거모지구 A-10블록 공공분양주택(본청약
@@ -1775,7 +1524,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000635-2026000635-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[1순위] 시흥 은계 에피트(조합원 취소분)(2회차)
@@ -1792,7 +1541,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000635-2026000635-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[2순위] 시흥 은계 에피트(조합원 취소분)(2회차)
@@ -1808,7 +1557,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000635-2026000635-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[발표] 시흥 은계 에피트(조합원 취소분)(2회차)
@@ -1824,7 +1573,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000635-2026000635-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270112
 SUMMARY:[계약] 시흥 은계 에피트(조합원 취소분)(2회차)
@@ -1840,7 +1589,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000610-2026000610-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[특공] 남한산성입구역 한신더휴 아르크엘
@@ -1857,7 +1606,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000610-2026000610-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261224
 SUMMARY:[1순위] 남한산성입구역 한신더휴 아르크엘
@@ -1874,7 +1623,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000610-2026000610-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[2순위] 남한산성입구역 한신더휴 아르크엘
@@ -1891,7 +1640,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000610-2026000610-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[발표] 남한산성입구역 한신더휴 아르크엘
@@ -1907,7 +1656,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000610-2026000610-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270115
 SUMMARY:[계약] 남한산성입구역 한신더휴 아르크엘
@@ -1924,7 +1673,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000646-2026000646-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[특공] 힐스테이트 고덕엘리스트 A35BL
@@ -1942,7 +1691,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000646-2026000646-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[1순위] 힐스테이트 고덕엘리스트 A35BL
@@ -1960,7 +1709,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000646-2026000646-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[2순위] 힐스테이트 고덕엘리스트 A35BL
@@ -1978,7 +1727,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000646-2026000646-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[발표] 힐스테이트 고덕엘리스트 A35BL
@@ -1996,7 +1745,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000646-2026000646-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270219
 SUMMARY:[계약] 힐스테이트 고덕엘리스트 A35BL
@@ -2014,7 +1763,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000645-2026000645-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[특공] 힐스테이트 고덕엘리스트 A34BL
@@ -2032,7 +1781,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000645-2026000645-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[1순위] 힐스테이트 고덕엘리스트 A34BL
@@ -2050,7 +1799,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000645-2026000645-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[2순위] 힐스테이트 고덕엘리스트 A34BL
@@ -2068,7 +1817,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000645-2026000645-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[발표] 힐스테이트 고덕엘리스트 A34BL
@@ -2086,7 +1835,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000645-2026000645-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270219
 SUMMARY:[계약] 힐스테이트 고덕엘리스트 A34BL
@@ -2104,7 +1853,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000640-2026000640-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[특공] 힐스테이트 고덕엘리스트 A31BL
@@ -2122,7 +1871,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000640-2026000640-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[1순위] 힐스테이트 고덕엘리스트 A31BL
@@ -2140,7 +1889,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000640-2026000640-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:[2순위] 힐스테이트 고덕엘리스트 A31BL
@@ -2158,7 +1907,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000640-2026000640-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[발표] 힐스테이트 고덕엘리스트 A31BL
@@ -2176,7 +1925,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000640-2026000640-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270219
 SUMMARY:[계약] 힐스테이트 고덕엘리스트 A31BL
@@ -2194,7 +1943,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000648-2026000648-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261230
 SUMMARY:[1순위] 수원당수지구 B-3블록 공공분양주택
@@ -2212,7 +1961,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000648-2026000648-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[2순위] 수원당수지구 B-3블록 공공분양주택
@@ -2230,7 +1979,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000648-2026000648-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:[발표] 수원당수지구 B-3블록 공공분양주택
@@ -2248,7 +1997,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000648-2026000648-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270410
 SUMMARY:[계약] 수원당수지구 B-3블록 공공분양주택
@@ -2266,7 +2015,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000642-2026000642-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[특공] 지웰 엘리움 양주 덕계역(2회차)
@@ -2284,7 +2033,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000642-2026000642-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:[1순위] 지웰 엘리움 양주 덕계역(2회차)
@@ -2302,7 +2051,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000642-2026000642-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[2순위] 지웰 엘리움 양주 덕계역(2회차)
@@ -2320,7 +2069,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000642-2026000642-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[발표] 지웰 엘리움 양주 덕계역(2회차)
@@ -2338,7 +2087,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000642-2026000642-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270121
 SUMMARY:[계약] 지웰 엘리움 양주 덕계역(2회차)
@@ -2356,7 +2105,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000613-2026000613-special@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[특공] 장안 솔렌시아 아파트
@@ -2373,7 +2122,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000613-2026000613-first@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270106
 SUMMARY:[1순위] 장안 솔렌시아 아파트
@@ -2390,7 +2139,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000613-2026000613-second@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[2순위] 장안 솔렌시아 아파트
@@ -2406,7 +2155,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000613-2026000613-winner@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:[발표] 장안 솔렌시아 아파트
@@ -2422,7 +2171,7 @@ URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
 END:VEVENT
 BEGIN:VEVENT
 UID:2026000613-2026000613-contract@cheongyakping
-DTSTAMP:20261223T015215Z
+DTSTAMP:20261224T020341Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270127
 SUMMARY:[계약] 장안 솔렌시아 아파트
@@ -2435,5 +2184,70 @@ DESCRIPTION:계약 체결: 당첨자가 서류를 내고 계약금을 납
 TRANSP:TRANSPARENT
 URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
  anageNo=2026000613&pblancNo=2026000613
+END:VEVENT
+BEGIN:VEVENT
+UID:2026000651-2026000651-first@cheongyakping
+DTSTAMP:20261224T020341Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270106
+SUMMARY:[1순위] 영등포자이 디그니티(조합원 취소분)
+LOCATION:서울특별시 영등포구 양평동1가 265-1 일원
+DESCRIPTION:1순위 접수: 청약통장 요건을 갖춘 분들이 신청
+ 하는 일반공급 첫 번째 기회예요.\n서울특별시 영등포구
+  양평동1가 265-1 일원\n공고문: https://www.applyhome.co.kr/ai/aia
+ /selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=202600065
+ 1\n※ 신청 전 입주자 모집공고문에서 자격과 일정을 꼭 
+ 확인하세요.
+TRANSP:TRANSPARENT
+URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
+ anageNo=2026000651&pblancNo=2026000651
+END:VEVENT
+BEGIN:VEVENT
+UID:2026000651-2026000651-second@cheongyakping
+DTSTAMP:20261224T020341Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:[2순위] 영등포자이 디그니티(조합원 취소분)
+LOCATION:서울특별시 영등포구 양평동1가 265-1 일원
+DESCRIPTION:2순위 접수: 1순위에서 마감되지 않았을 때 이어
+ 지는 신청 기회예요.\n서울특별시 영등포구 양평동1가 26
+ 5-1 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPb
+ lancDetail.do?houseManageNo=2026000651&pblancNo=2026000651\n※ 신청 전
+  입주자 모집공고문에서 자격과 일정을 꼭 확인하세요.
+TRANSP:TRANSPARENT
+URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
+ anageNo=2026000651&pblancNo=2026000651
+END:VEVENT
+BEGIN:VEVENT
+UID:2026000651-2026000651-winner@cheongyakping
+DTSTAMP:20261224T020341Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:[발표] 영등포자이 디그니티(조합원 취소분)
+LOCATION:서울특별시 영등포구 양평동1가 265-1 일원
+DESCRIPTION:당첨자 발표: 청약홈 등에서 당첨 여부를 확인
+ 할 수 있어요.\n서울특별시 영등포구 양평동1가 265-1 일
+ 원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDet
+ ail.do?houseManageNo=2026000651&pblancNo=2026000651\n※ 신청 전 입주
+ 자 모집공고문에서 자격과 일정을 꼭 확인하세요.
+TRANSP:TRANSPARENT
+URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
+ anageNo=2026000651&pblancNo=2026000651
+END:VEVENT
+BEGIN:VEVENT
+UID:2026000651-2026000651-contract@cheongyakping
+DTSTAMP:20261224T020341Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270128
+SUMMARY:[계약] 영등포자이 디그니티(조합원 취소분)
+LOCATION:서울특별시 영등포구 양평동1가 265-1 일원
+DESCRIPTION:계약 체결: 당첨자가 서류를 내고 계약금을 납
+ 부하는 기간이에요.\n서울특별시 영등포구 양평동1가 265
+ -1 일원\n공고문: https://www.applyhome.co.kr/ai/aia/selectAPTLttotPbl
+ ancDetail.do?houseManageNo=2026000651&pblancNo=2026000651\n※ 신청 전 
+ 입주자 모집공고문에서 자격과 일정을 꼭 확인하세요.
+TRANSP:TRANSPARENT
+URL:https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseM
+ anageNo=2026000651&pblancNo=2026000651
 END:VEVENT
 END:VCALENDAR

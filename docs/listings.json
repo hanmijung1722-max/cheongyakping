@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:52+09:00",
+ "updated": "2026-12-24T11:03+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -753,112 +753,6 @@
    ]
   },
   {
-   "id": "2026000528-2026000528",
-   "manage_no": "2026000528",
-   "pblanc_no": "2026000528",
-   "name": "광교 자연앤 센트레빌(A17BL) 공공분양주택",
-   "region": "경기",
-   "address": "경기도 수원시 영통구 원천동 633번지 일원",
-   "units": 360,
-   "builder": "동부건설(주), (주)에이치제이중공업, 대보건설(주), (주)우호건설, 씨앤씨종합건설(주)",
-   "developer": "경기주택도시공사",
-   "move_in": "202910",
-   "phone": "0312611770",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000528&pblancNo=2026000528",
-   "kind": "국민",
-   "reg": {
-    "spec": true,
-    "adj": true
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-10-30",
-     "end": "2026-10-30"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-09",
-     "end": "2026-11-09"
-    },
-    {
-     "kind": "first",
-     "start": "2026-11-10",
-     "end": "2026-11-10"
-    },
-    {
-     "kind": "second",
-     "start": "2026-11-11",
-     "end": "2026-11-11"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-11-17",
-     "end": "2026-11-17"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-21",
-     "end": "2026-12-23"
-    }
-   ],
-   "supply": {
-    "general": 90,
-    "newlywed": 36,
-    "first_home": 54,
-    "multi_child": 36,
-    "parents": 18,
-    "institution": 54,
-    "newborn": 72,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "084.7637A",
-     "area": 84.76,
-     "general": 10,
-     "price": 94930,
-     "newlywed": 4,
-     "first_home": 6,
-     "multi_child": 4,
-     "parents": 2,
-     "institution": 6,
-     "newborn": 8,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.8159B",
-     "area": 84.82,
-     "general": 70,
-     "price": 94890,
-     "newlywed": 28,
-     "first_home": 41,
-     "multi_child": 28,
-     "parents": 14,
-     "institution": 42,
-     "newborn": 55,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.6192C",
-     "area": 84.62,
-     "general": 10,
-     "price": 93860,
-     "newlywed": 4,
-     "first_home": 7,
-     "multi_child": 4,
-     "parents": 2,
-     "institution": 6,
-     "newborn": 9,
-     "youth": 0,
-     "etc": 0
-    }
-   ]
-  },
-  {
    "id": "2026000527-2026000527",
    "manage_no": "2026000527",
    "pblanc_no": "2026000527",
@@ -1398,274 +1292,6 @@
      "newborn": 23,
      "youth": 0,
      "etc": 12
-    }
-   ]
-  },
-  {
-   "id": "2026000591-2026000591",
-   "manage_no": "2026000591",
-   "pblanc_no": "2026000591",
-   "name": "소사 휴먼빌",
-   "region": "경기",
-   "address": "경기도 부천시 소사구 소사본동 277-30번지 일원",
-   "units": 45,
-   "builder": "일신건영(주)",
-   "developer": "소사본동277의30번지일원가로주택정비사업조합",
-   "move_in": "202805",
-   "phone": "0326750022",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000591&pblancNo=2026000591",
-   "kind": "민영",
-   "reg": {
-    "spec": false,
-    "adj": false
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-11-20",
-     "end": "2026-11-20"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    {
-     "kind": "first",
-     "start": "2026-12-01",
-     "end": "2026-12-01"
-    },
-    {
-     "kind": "second",
-     "start": "2026-12-02",
-     "end": "2026-12-02"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-12-08",
-     "end": "2026-12-08"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-21",
-     "end": "2026-12-23"
-    }
-   ],
-   "supply": {
-    "general": 22,
-    "newlywed": 7,
-    "first_home": 4,
-    "multi_child": 4,
-    "parents": 0,
-    "institution": 4,
-    "newborn": 4,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "059.9906A",
-     "area": 59.99,
-     "general": 4,
-     "price": 55932,
-     "newlywed": 1,
-     "first_home": 1,
-     "multi_child": 1,
-     "parents": 0,
-     "institution": 1,
-     "newborn": 1,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "059.2735B",
-     "area": 59.27,
-     "general": 6,
-     "price": 54986,
-     "newlywed": 2,
-     "first_home": 1,
-     "multi_child": 1,
-     "parents": 0,
-     "institution": 1,
-     "newborn": 1,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "059.2599C",
-     "area": 59.26,
-     "general": 2,
-     "price": 55051,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "059.1615D",
-     "area": 59.16,
-     "general": 1,
-     "price": 49355,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.5869A",
-     "area": 84.59,
-     "general": 4,
-     "price": 78256,
-     "newlywed": 2,
-     "first_home": 1,
-     "multi_child": 1,
-     "parents": 0,
-     "institution": 1,
-     "newborn": 1,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.6433B",
-     "area": 84.64,
-     "general": 4,
-     "price": 78307,
-     "newlywed": 2,
-     "first_home": 1,
-     "multi_child": 1,
-     "parents": 0,
-     "institution": 1,
-     "newborn": 1,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9848C",
-     "area": 84.98,
-     "general": 1,
-     "price": 78847,
-     "newlywed": 0,
-     "first_home": 0,
-     "multi_child": 0,
-     "parents": 0,
-     "institution": 0,
-     "newborn": 0,
-     "youth": 0,
-     "etc": 0
-    }
-   ]
-  },
-  {
-   "id": "2026000585-2026000585",
-   "manage_no": "2026000585",
-   "pblanc_no": "2026000585",
-   "name": "고양 한신더휴 퍼스트원",
-   "region": "경기",
-   "address": "경기도 고양시 덕양구 행신동 173-1번지 일원",
-   "units": 102,
-   "builder": "한신공영 주식회사",
-   "developer": "행신2의1구역재건축정비사업조합",
-   "move_in": "202905",
-   "phone": "0231593428",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000585&pblancNo=2026000585",
-   "kind": "민영",
-   "reg": {
-    "spec": false,
-    "adj": false
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-11-19",
-     "end": "2026-11-19"
-    },
-    {
-     "kind": "special",
-     "start": "2026-11-30",
-     "end": "2026-11-30"
-    },
-    {
-     "kind": "first",
-     "start": "2026-12-01",
-     "end": "2026-12-01"
-    },
-    {
-     "kind": "second",
-     "start": "2026-12-02",
-     "end": "2026-12-02"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-12-09",
-     "end": "2026-12-09"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-21",
-     "end": "2026-12-23"
-    }
-   ],
-   "supply": {
-    "general": 41,
-    "newlywed": 16,
-    "first_home": 8,
-    "multi_child": 11,
-    "parents": 4,
-    "institution": 11,
-    "newborn": 11,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "059.8728",
-     "area": 59.87,
-     "general": 7,
-     "price": 64472,
-     "newlywed": 5,
-     "first_home": 3,
-     "multi_child": 3,
-     "parents": 1,
-     "institution": 3,
-     "newborn": 4,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "071.9348",
-     "area": 71.93,
-     "general": 21,
-     "price": 72944,
-     "newlywed": 6,
-     "first_home": 3,
-     "multi_child": 4,
-     "parents": 2,
-     "institution": 5,
-     "newborn": 4,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.9614",
-     "area": 84.96,
-     "general": 13,
-     "price": 84579,
-     "newlywed": 5,
-     "first_home": 2,
-     "multi_child": 4,
-     "parents": 1,
-     "institution": 3,
-     "newborn": 3,
-     "youth": 0,
-     "etc": 0
     }
    ]
   },
@@ -3831,6 +3457,121 @@
      "parents": 0,
      "institution": 1,
      "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000651-2026000651",
+   "manage_no": "2026000651",
+   "pblanc_no": "2026000651",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "region": "서울",
+   "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+   "units": 4,
+   "builder": "지에스건설 주식회사",
+   "developer": "양평제12구역도시환경정비사업조합",
+   "move_in": "202701",
+   "phone": "0220520180",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-23",
+     "end": "2026-12-23"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-04",
+     "end": "2027-01-05"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-06",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-12",
+     "end": "2027-01-12"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-25",
+     "end": "2027-01-27"
+    }
+   ],
+   "supply": {
+    "general": 4,
+    "newlywed": 0,
+    "first_home": 0,
+    "multi_child": 0,
+    "parents": 0,
+    "institution": 0,
+    "newborn": 0,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.9921A",
+     "area": 59.99,
+     "general": 1,
+     "price": 183400,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9318C",
+     "area": 59.93,
+     "general": 1,
+     "price": 183400,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9087A",
+     "area": 84.91,
+     "general": 1,
+     "price": 239400,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.8353B",
+     "area": 84.84,
+     "general": 1,
+     "price": 234600,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
      "youth": 0,
      "etc": 0
     }
