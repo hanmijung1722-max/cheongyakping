@@ -1,5 +1,91 @@
 [
  {
+  "name": "서대문포레스트힐 중앙하이츠",
+  "rows": [
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000652",
+    "HOUSE_TY": "036.8514G",
+    "INSTT_RECOMEND_HSHLDCO": 0,
+    "LFE_FRST_HSHLDCO": 0,
+    "LTTOT_TOP_AMOUNT": "53900",
+    "MNYCH_HSHLDCO": 0,
+    "MODEL_NO": "01",
+    "NWBB_HSHLDCO": 0,
+    "NWWDS_HSHLDCO": 0,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
+    "PBLANC_NO": "2026000652",
+    "SPSPLY_HSHLDCO": 0,
+    "SUPLY_AR": "46.7026",
+    "SUPLY_HSHLDCO": 2,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   },
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000652",
+    "HOUSE_TY": "059.9569A",
+    "INSTT_RECOMEND_HSHLDCO": 3,
+    "LFE_FRST_HSHLDCO": 2,
+    "LTTOT_TOP_AMOUNT": "99600",
+    "MNYCH_HSHLDCO": 3,
+    "MODEL_NO": "02",
+    "NWBB_HSHLDCO": 3,
+    "NWWDS_HSHLDCO": 4,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 1,
+    "PBLANC_NO": "2026000652",
+    "SPSPLY_HSHLDCO": 16,
+    "SUPLY_AR": "75.2933",
+    "SUPLY_HSHLDCO": 12,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   }
+  ]
+ },
+ {
+  "name": "디에이치 반포124",
+  "rows": [
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000608",
+    "HOUSE_TY": "059.9800A",
+    "INSTT_RECOMEND_HSHLDCO": 13,
+    "LFE_FRST_HSHLDCO": 9,
+    "LTTOT_TOP_AMOUNT": "244760",
+    "MNYCH_HSHLDCO": 12,
+    "MODEL_NO": "01",
+    "NWBB_HSHLDCO": 13,
+    "NWWDS_HSHLDCO": 19,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 4,
+    "PBLANC_NO": "2026000608",
+    "SPSPLY_HSHLDCO": 70,
+    "SUPLY_AR": "81.4100",
+    "SUPLY_HSHLDCO": 55,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   },
+   {
+    "ETC_HSHLDCO": 0,
+    "HOUSE_MANAGE_NO": "2026000608",
+    "HOUSE_TY": "059.9900B",
+    "INSTT_RECOMEND_HSHLDCO": 16,
+    "LFE_FRST_HSHLDCO": 11,
+    "LTTOT_TOP_AMOUNT": "245780",
+    "MNYCH_HSHLDCO": 16,
+    "MODEL_NO": "02",
+    "NWBB_HSHLDCO": 15,
+    "NWWDS_HSHLDCO": 23,
+    "OLD_PARNTS_SUPORT_HSHLDCO": 5,
+    "PBLANC_NO": "2026000608",
+    "SPSPLY_HSHLDCO": 86,
+    "SUPLY_AR": "81.3400",
+    "SUPLY_HSHLDCO": 68,
+    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
+    "YGMN_HSHLDCO": 0
+   }
+  ]
+ },
+ {
   "name": "영등포자이 디그니티(조합원 취소분)",
   "rows": [
    {
@@ -37,92 +123,6 @@
     "SPSPLY_HSHLDCO": 0,
     "SUPLY_AR": "80.6452",
     "SUPLY_HSHLDCO": 1,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   }
-  ]
- },
- {
-  "name": "장안 솔렌시아 아파트",
-  "rows": [
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000613",
-    "HOUSE_TY": "054.0800 ",
-    "INSTT_RECOMEND_HSHLDCO": 0,
-    "LFE_FRST_HSHLDCO": 0,
-    "LTTOT_TOP_AMOUNT": "80700",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "01",
-    "NWBB_HSHLDCO": 0,
-    "NWWDS_HSHLDCO": 0,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000613",
-    "SPSPLY_HSHLDCO": 0,
-    "SUPLY_AR": "73.6628",
-    "SUPLY_HSHLDCO": 1,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   },
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000613",
-    "HOUSE_TY": "055.1600 ",
-    "INSTT_RECOMEND_HSHLDCO": 0,
-    "LFE_FRST_HSHLDCO": 0,
-    "LTTOT_TOP_AMOUNT": "78700",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "02",
-    "NWBB_HSHLDCO": 0,
-    "NWWDS_HSHLDCO": 0,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000613",
-    "SPSPLY_HSHLDCO": 0,
-    "SUPLY_AR": "76.3483",
-    "SUPLY_HSHLDCO": 1,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   }
-  ]
- },
- {
-  "name": "서초 롯데캐슬 아트팰리스",
-  "rows": [
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000547",
-    "HOUSE_TY": "035.3230 ",
-    "INSTT_RECOMEND_HSHLDCO": 2,
-    "LFE_FRST_HSHLDCO": 1,
-    "LTTOT_TOP_AMOUNT": "88350",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "01",
-    "NWBB_HSHLDCO": 2,
-    "NWWDS_HSHLDCO": 3,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000547",
-    "SPSPLY_HSHLDCO": 8,
-    "SUPLY_AR": "61.1484",
-    "SUPLY_HSHLDCO": 16,
-    "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
-    "YGMN_HSHLDCO": 0
-   },
-   {
-    "ETC_HSHLDCO": 0,
-    "HOUSE_MANAGE_NO": "2026000547",
-    "HOUSE_TY": "037.9190A",
-    "INSTT_RECOMEND_HSHLDCO": 2,
-    "LFE_FRST_HSHLDCO": 1,
-    "LTTOT_TOP_AMOUNT": "101820",
-    "MNYCH_HSHLDCO": 0,
-    "MODEL_NO": "02",
-    "NWBB_HSHLDCO": 2,
-    "NWWDS_HSHLDCO": 3,
-    "OLD_PARNTS_SUPORT_HSHLDCO": 0,
-    "PBLANC_NO": "2026000547",
-    "SPSPLY_HSHLDCO": 8,
-    "SUPLY_AR": "66.2614",
-    "SUPLY_HSHLDCO": 16,
     "TRANSR_INSTT_ENFSN_HSHLDCO": 0,
     "YGMN_HSHLDCO": 0
    }

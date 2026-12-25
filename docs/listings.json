@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:03+09:00",
+ "updated": "2026-12-25T10:59+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -3457,6 +3457,470 @@
      "parents": 0,
      "institution": 1,
      "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000652-2026000652",
+   "manage_no": "2026000652",
+   "pblanc_no": "2026000652",
+   "name": "서대문포레스트힐 중앙하이츠",
+   "region": "서울",
+   "address": "서울특별시 서대문구 홍은동 322-1 일원",
+   "units": 77,
+   "builder": "씨에이이앤씨 주식회사",
+   "developer": "홍은동322의1일원 가로주택정비사업조합",
+   "move_in": "202905",
+   "phone": "18996730",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "special",
+     "start": "2027-01-04",
+     "end": "2027-01-04"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-05",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-07",
+     "end": "2027-01-07"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-13",
+     "end": "2027-01-13"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-25",
+     "end": "2027-01-27"
+    }
+   ],
+   "supply": {
+    "general": 35,
+    "newlywed": 12,
+    "first_home": 6,
+    "multi_child": 8,
+    "parents": 2,
+    "institution": 7,
+    "newborn": 7,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "036.8514G",
+     "area": 36.85,
+     "general": 2,
+     "price": 53900,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9569A",
+     "area": 59.96,
+     "general": 12,
+     "price": 99600,
+     "newlywed": 4,
+     "first_home": 2,
+     "multi_child": 3,
+     "parents": 1,
+     "institution": 3,
+     "newborn": 3,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "061.3222B",
+     "area": 61.32,
+     "general": 3,
+     "price": 94500,
+     "newlywed": 1,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "073.0879C",
+     "area": 73.09,
+     "general": 2,
+     "price": 115600,
+     "newlywed": 1,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "073.0211D",
+     "area": 73.02,
+     "general": 2,
+     "price": 112200,
+     "newlywed": 1,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "073.1482H",
+     "area": 73.15,
+     "general": 2,
+     "price": 117100,
+     "newlywed": 1,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "073.0879P",
+     "area": 73.09,
+     "general": 2,
+     "price": 135400,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "079.0764F",
+     "area": 79.08,
+     "general": 3,
+     "price": 115100,
+     "newlywed": 1,
+     "first_home": 0,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "079.0764P",
+     "area": 79.08,
+     "general": 1,
+     "price": 138700,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9768E",
+     "area": 84.98,
+     "general": 4,
+     "price": 129700,
+     "newlywed": 3,
+     "first_home": 2,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 2,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9768P",
+     "area": 84.98,
+     "general": 2,
+     "price": 156200,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000608-2026000608",
+   "manage_no": "2026000608",
+   "pblanc_no": "2026000608",
+   "name": "디에이치 반포124",
+   "region": "서울",
+   "address": "서울특별시 서초구 반포동 810번지 일대",
+   "units": 1801,
+   "builder": "현대건설(주)",
+   "developer": "반포주공1단지주택재건축정비사업조합",
+   "move_in": "202712",
+   "phone": "0266776080",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-24",
+     "end": "2026-12-24"
+    },
+    {
+     "kind": "special",
+     "start": "2027-01-04",
+     "end": "2027-01-04"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-05",
+     "end": "2027-01-06"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-07",
+     "end": "2027-01-07"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-13",
+     "end": "2027-01-13"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-01-30",
+     "end": "2027-02-13"
+    }
+   ],
+   "supply": {
+    "general": 871,
+    "newlywed": 249,
+    "first_home": 116,
+    "multi_child": 180,
+    "parents": 54,
+    "institution": 165,
+    "newborn": 166,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.9800A",
+     "area": 59.98,
+     "general": 55,
+     "price": 244760,
+     "newlywed": 19,
+     "first_home": 9,
+     "multi_child": 12,
+     "parents": 4,
+     "institution": 13,
+     "newborn": 13,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.9900B",
+     "area": 59.99,
+     "general": 68,
+     "price": 245780,
+     "newlywed": 23,
+     "first_home": 11,
+     "multi_child": 16,
+     "parents": 5,
+     "institution": 16,
+     "newborn": 15,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "080.7200A",
+     "area": 80.72,
+     "general": 3,
+     "price": 321360,
+     "newlywed": 1,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "080.6200B",
+     "area": 80.62,
+     "general": 9,
+     "price": 319330,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 2,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9800A",
+     "area": 84.98,
+     "general": 231,
+     "price": 346790,
+     "newlywed": 77,
+     "first_home": 36,
+     "multi_child": 52,
+     "parents": 15,
+     "institution": 50,
+     "newborn": 51,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9900B",
+     "area": 84.99,
+     "general": 368,
+     "price": 347710,
+     "newlywed": 122,
+     "first_home": 57,
+     "multi_child": 82,
+     "parents": 25,
+     "institution": 86,
+     "newborn": 81,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.9600C",
+     "area": 84.96,
+     "general": 13,
+     "price": 345020,
+     "newlywed": 4,
+     "first_home": 2,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 3,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "099.9800A",
+     "area": 99.98,
+     "general": 71,
+     "price": 400900,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 8,
+     "parents": 2,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "114.9200A",
+     "area": 114.92,
+     "general": 8,
+     "price": 429870,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "114.9700B",
+     "area": 114.97,
+     "general": 26,
+     "price": 453460,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 4,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "114.9800C",
+     "area": 114.98,
+     "general": 4,
+     "price": 423110,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "130.9600A",
+     "area": 130.96,
+     "general": 10,
+     "price": 480780,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 2,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "130.8900C",
+     "area": 130.89,
+     "general": 5,
+     "price": 472820,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
      "youth": 0,
      "etc": 0
     }
