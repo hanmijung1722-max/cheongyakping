@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:50+09:00",
+ "updated": "2026-12-29T13:04+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -4030,6 +4030,196 @@
      "area": 84.84,
      "general": 1,
      "price": 234600,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000636-2026000636",
+   "manage_no": "2026000636",
+   "pblanc_no": "2026000636",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "region": "경기",
+   "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "units": 52,
+   "builder": "(주)서희건설",
+   "developer": "엘지로 지역 주택조합",
+   "move_in": "202702",
+   "phone": "18006366",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "kind": "민영",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-28",
+     "end": "2026-12-28"
+    },
+    {
+     "kind": "special",
+     "start": "2027-01-07",
+     "end": "2027-01-07"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-08",
+     "end": "2027-01-08"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-11",
+     "end": "2027-01-11"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-18",
+     "end": "2027-01-18"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-02-04",
+     "end": "2027-02-06"
+    }
+   ],
+   "supply": {
+    "general": 27,
+    "newlywed": 7,
+    "first_home": 4,
+    "multi_child": 4,
+    "parents": 1,
+    "institution": 5,
+    "newborn": 4,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.7537A",
+     "area": 59.75,
+     "general": 4,
+     "price": 49400,
+     "newlywed": 1,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "059.7718B",
+     "area": 59.77,
+     "general": 4,
+     "price": 49300,
+     "newlywed": 2,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "071.7849A",
+     "area": 71.78,
+     "general": 1,
+     "price": 53100,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "071.7007B",
+     "area": 71.7,
+     "general": 6,
+     "price": 58500,
+     "newlywed": 2,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 1,
+     "institution": 2,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "071.8200C",
+     "area": 71.82,
+     "general": 2,
+     "price": 58600,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "071.4998D",
+     "area": 71.5,
+     "general": 3,
+     "price": 57800,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.8277A",
+     "area": 84.83,
+     "general": 3,
+     "price": 64100,
+     "newlywed": 1,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.7233B",
+     "area": 84.72,
+     "general": 3,
+     "price": 66000,
+     "newlywed": 1,
+     "first_home": 1,
+     "multi_child": 1,
+     "parents": 0,
+     "institution": 1,
+     "newborn": 1,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "084.7927C",
+     "area": 84.79,
+     "general": 1,
+     "price": 62700,
      "newlywed": 0,
      "first_home": 0,
      "multi_child": 0,
