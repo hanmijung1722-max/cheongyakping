@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:20+09:00",
+ "updated": "2026-12-31T11:02+09:00",
  "sample": false,
  "alarm_hour": 9,
  "alarms": {
@@ -1398,126 +1398,6 @@
      "newborn": 16,
      "youth": 0,
      "etc": 5
-    }
-   ]
-  },
-  {
-   "id": "2026000612-2026000612",
-   "manage_no": "2026000612",
-   "pblanc_no": "2026000612",
-   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
-   "region": "경기",
-   "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-2BL",
-   "units": 661,
-   "builder": "(주)동일토건",
-   "developer": "(주)디케이이엔씨",
-   "move_in": "202905",
-   "phone": "15330589",
-   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000612&pblancNo=2026000612",
-   "kind": "민영",
-   "reg": {
-    "spec": false,
-    "adj": false
-   },
-   "events": [
-    {
-     "kind": "announcement",
-     "start": "2026-11-27",
-     "end": "2026-11-27"
-    },
-    {
-     "kind": "special",
-     "start": "2026-12-07",
-     "end": "2026-12-08"
-    },
-    {
-     "kind": "first",
-     "start": "2026-12-09",
-     "end": "2026-12-09"
-    },
-    {
-     "kind": "second",
-     "start": "2026-12-10",
-     "end": "2026-12-10"
-    },
-    {
-     "kind": "winner",
-     "start": "2026-12-16",
-     "end": "2026-12-16"
-    },
-    {
-     "kind": "contract",
-     "start": "2026-12-28",
-     "end": "2026-12-30"
-    }
-   ],
-   "supply": {
-    "general": 89,
-    "newlywed": 101,
-    "first_home": 114,
-    "multi_child": 67,
-    "parents": 22,
-    "institution": 67,
-    "newborn": 67,
-    "youth": 0,
-    "etc": 0
-   },
-   "types": [
-    {
-     "ty": "059.9390A",
-     "area": 59.94,
-     "general": 36,
-     "price": 44300,
-     "newlywed": 38,
-     "first_home": 43,
-     "multi_child": 25,
-     "parents": 8,
-     "institution": 25,
-     "newborn": 25,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "059.8977B",
-     "area": 59.9,
-     "general": 16,
-     "price": 43200,
-     "newlywed": 18,
-     "first_home": 21,
-     "multi_child": 12,
-     "parents": 4,
-     "institution": 12,
-     "newborn": 12,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "071.8211B",
-     "area": 71.82,
-     "general": 14,
-     "price": 49500,
-     "newlywed": 18,
-     "first_home": 20,
-     "multi_child": 12,
-     "parents": 4,
-     "institution": 12,
-     "newborn": 12,
-     "youth": 0,
-     "etc": 0
-    },
-    {
-     "ty": "084.7577A",
-     "area": 84.76,
-     "general": 23,
-     "price": 56800,
-     "newlywed": 27,
-     "first_home": 30,
-     "multi_child": 18,
-     "parents": 6,
-     "institution": 18,
-     "newborn": 18,
-     "youth": 0,
-     "etc": 0
     }
    ]
   },
@@ -4226,6 +4106,485 @@
      "parents": 0,
      "institution": 0,
      "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026820016-2026820016",
+   "manage_no": "2026820016",
+   "pblanc_no": "2026820016",
+   "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+   "region": "경기",
+   "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록",
+   "units": 357,
+   "builder": "지평토건(주), 주식회사 동원개발, 한일이앤씨(주), 티디 주식회사, 토양종합건설 주식회사",
+   "developer": "한국토지주택공사 경기남부지역본부",
+   "move_in": "203004",
+   "phone": "0312975229",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-11",
+     "end": "2027-01-18"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-19",
+     "end": "2027-01-19"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-29",
+     "end": "2027-01-29"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-05-19",
+     "end": "2027-05-21"
+    }
+   ],
+   "supply": {
+    "general": 0,
+    "newlywed": 0,
+    "first_home": 0,
+    "multi_child": 0,
+    "parents": 0,
+    "institution": 0,
+    "newborn": 0,
+    "youth": 0,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "055.0000A",
+     "area": 55.0,
+     "general": 0,
+     "price": 45914,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "055.0000B",
+     "area": 55.0,
+     "general": 0,
+     "price": 45906,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 0,
+     "parents": 0,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000647-2026000647",
+   "manage_no": "2026000647",
+   "pblanc_no": "2026000647",
+   "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+   "region": "경기",
+   "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL",
+   "units": 734,
+   "builder": "우미건설(주)",
+   "developer": "구리갈매에스원피에프브이 주식회사",
+   "move_in": "202911",
+   "phone": "0315281007",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+   "kind": "민영",
+   "reg": {
+    "spec": true,
+    "adj": true
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "special",
+     "start": "2027-01-11",
+     "end": "2027-01-11"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-12",
+     "end": "2027-01-12"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-13",
+     "end": "2027-01-13"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-01-19",
+     "end": "2027-01-19"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-02-01",
+     "end": "2027-02-04"
+    }
+   ],
+   "supply": {
+    "general": 412,
+    "newlywed": 55,
+    "first_home": 62,
+    "multi_child": 73,
+    "parents": 22,
+    "institution": 36,
+    "newborn": 36,
+    "youth": 0,
+    "etc": 38
+   },
+   "types": [
+    {
+     "ty": "084.9902A",
+     "area": 84.99,
+     "general": 44,
+     "price": 80400,
+     "newlywed": 25,
+     "first_home": 28,
+     "multi_child": 16,
+     "parents": 5,
+     "institution": 16,
+     "newborn": 16,
+     "youth": 0,
+     "etc": 17
+    },
+    {
+     "ty": "084.9940B",
+     "area": 84.99,
+     "general": 37,
+     "price": 80400,
+     "newlywed": 22,
+     "first_home": 25,
+     "multi_child": 14,
+     "parents": 4,
+     "institution": 14,
+     "newborn": 14,
+     "youth": 0,
+     "etc": 15
+    },
+    {
+     "ty": "084.9949C",
+     "area": 84.99,
+     "general": 13,
+     "price": 79500,
+     "newlywed": 8,
+     "first_home": 9,
+     "multi_child": 6,
+     "parents": 1,
+     "institution": 6,
+     "newborn": 6,
+     "youth": 0,
+     "etc": 6
+    },
+    {
+     "ty": "101.9912A",
+     "area": 101.99,
+     "general": 172,
+     "price": 90500,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 20,
+     "parents": 6,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "101.9930B",
+     "area": 101.99,
+     "general": 132,
+     "price": 89500,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 15,
+     "parents": 5,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    },
+    {
+     "ty": "111.8262B",
+     "area": 111.83,
+     "general": 14,
+     "price": 91300,
+     "newlywed": 0,
+     "first_home": 0,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 0,
+     "youth": 0,
+     "etc": 0
+    }
+   ]
+  },
+  {
+   "id": "2026000656-2026000656",
+   "manage_no": "2026000656",
+   "pblanc_no": "2026000656",
+   "name": "고양창릉지구 S-2블록 공공분양주택",
+   "region": "경기",
+   "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+   "units": 773,
+   "builder": "(주)라인건설, (주)동양건설사업, 남해종합건설(주)",
+   "developer": "한국토지주택공사 경기북부지역본부",
+   "move_in": "203001",
+   "phone": "0319432230",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-25",
+     "end": "2027-01-25"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-26",
+     "end": "2027-01-27"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-02-17",
+     "end": "2027-02-17"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-05-17",
+     "end": "2027-05-22"
+    }
+   ],
+   "supply": {
+    "general": 193,
+    "newlywed": 75,
+    "first_home": 114,
+    "multi_child": 75,
+    "parents": 21,
+    "institution": 110,
+    "newborn": 153,
+    "youth": 0,
+    "etc": 32
+   },
+   "types": [
+    {
+     "ty": "059.9300D",
+     "area": 59.93,
+     "general": 98,
+     "price": 60787,
+     "newlywed": 42,
+     "first_home": 63,
+     "multi_child": 42,
+     "parents": 12,
+     "institution": 66,
+     "newborn": 84,
+     "youth": 0,
+     "etc": 17
+    },
+    {
+     "ty": "059.4400E",
+     "area": 59.44,
+     "general": 25,
+     "price": 60290,
+     "newlywed": 10,
+     "first_home": 15,
+     "multi_child": 10,
+     "parents": 3,
+     "institution": 15,
+     "newborn": 20,
+     "youth": 0,
+     "etc": 4
+    },
+    {
+     "ty": "084.5100B",
+     "area": 84.51,
+     "general": 27,
+     "price": 84571,
+     "newlywed": 9,
+     "first_home": 14,
+     "multi_child": 9,
+     "parents": 2,
+     "institution": 11,
+     "newborn": 19,
+     "youth": 0,
+     "etc": 4
+    },
+    {
+     "ty": "084.9500C",
+     "area": 84.95,
+     "general": 13,
+     "price": 86703,
+     "newlywed": 3,
+     "first_home": 5,
+     "multi_child": 3,
+     "parents": 1,
+     "institution": 2,
+     "newborn": 7,
+     "youth": 0,
+     "etc": 1
+    },
+    {
+     "ty": "084.9600D",
+     "area": 84.96,
+     "general": 30,
+     "price": 85022,
+     "newlywed": 11,
+     "first_home": 17,
+     "multi_child": 11,
+     "parents": 3,
+     "institution": 16,
+     "newborn": 23,
+     "youth": 0,
+     "etc": 6
+    }
+   ]
+  },
+  {
+   "id": "2026000655-2026000655",
+   "manage_no": "2026000655",
+   "pblanc_no": "2026000655",
+   "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+   "region": "경기",
+   "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록",
+   "units": 284,
+   "builder": "(주)라인건설, (주)동양건설산업, 남해종합건설(주)",
+   "developer": "한국토지주택공사 경기북부지역본부",
+   "move_in": "203001",
+   "phone": "0319432230",
+   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+   "kind": "국민",
+   "reg": {
+    "spec": false,
+    "adj": false
+   },
+   "events": [
+    {
+     "kind": "announcement",
+     "start": "2026-12-30",
+     "end": "2026-12-30"
+    },
+    {
+     "kind": "first",
+     "start": "2027-01-25",
+     "end": "2027-01-26"
+    },
+    {
+     "kind": "second",
+     "start": "2027-01-27",
+     "end": "2027-01-27"
+    },
+    {
+     "kind": "winner",
+     "start": "2027-02-18",
+     "end": "2027-02-18"
+    },
+    {
+     "kind": "contract",
+     "start": "2027-06-16",
+     "end": "2027-06-18"
+    }
+   ],
+   "supply": {
+    "general": 90,
+    "newlywed": 42,
+    "first_home": 19,
+    "multi_child": 27,
+    "parents": 8,
+    "institution": 0,
+    "newborn": 56,
+    "youth": 42,
+    "etc": 0
+   },
+   "types": [
+    {
+     "ty": "059.9300A",
+     "area": 59.93,
+     "general": 35,
+     "price": 60191,
+     "newlywed": 20,
+     "first_home": 9,
+     "multi_child": 13,
+     "parents": 4,
+     "institution": 0,
+     "newborn": 26,
+     "youth": 24,
+     "etc": 0
+    },
+    {
+     "ty": "059.4100B",
+     "area": 59.41,
+     "general": 9,
+     "price": 59668,
+     "newlywed": 3,
+     "first_home": 1,
+     "multi_child": 2,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 4,
+     "youth": 4,
+     "etc": 0
+    },
+    {
+     "ty": "059.9200C",
+     "area": 59.92,
+     "general": 21,
+     "price": 60181,
+     "newlywed": 11,
+     "first_home": 5,
+     "multi_child": 7,
+     "parents": 2,
+     "institution": 0,
+     "newborn": 15,
+     "youth": 14,
+     "etc": 0
+    },
+    {
+     "ty": "084.9800A",
+     "area": 84.98,
+     "general": 25,
+     "price": 84208,
+     "newlywed": 8,
+     "first_home": 4,
+     "multi_child": 5,
+     "parents": 1,
+     "institution": 0,
+     "newborn": 11,
      "youth": 0,
      "etc": 0
     }
